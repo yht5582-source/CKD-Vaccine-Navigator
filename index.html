@@ -16,6 +16,8 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.2;lette
 main{padding-block:24px 40px}.demo{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:20px}.demo strong{font-size:.88rem;margin-right:4px}.secondary,.primary,.ghost{border-radius:8px;padding:8px 13px;border:1px solid var(--line);font-weight:700;font-size:.88rem;min-height:40px}.secondary{background:#fff;color:var(--ink)}.secondary:hover{border-color:#71a69b;background:#f4fbf8}.primary{background:var(--teal);color:white;border-color:var(--teal);padding-inline:17px}.primary:hover{background:#075b4d}.ghost{background:transparent;color:var(--muted);border-color:transparent}.ghost:hover{background:var(--bg)}
 .demo [aria-pressed=true]{color:var(--teal);background:var(--mint);border-color:var(--teal)}.case-summary{margin-top:14px;padding:11px 13px;border:1px solid #cbe5dc;border-radius:9px;background:#eef7f4;break-inside:avoid}.case-summary p{margin-top:5px;font-size:.9rem}.case-summary p:last-child{color:var(--muted)}
 .event-list .reminder-options{display:flex;gap:8px 13px;flex-wrap:wrap;align-items:end;margin-top:10px}.reminder-options select{min-height:40px}.reminder-row{margin-block:4px}.dose-history{color:var(--teal);font-weight:650}.event-list .reminder-row .status{margin-inline-start:6px}@media print{.reminder-options,.reminder-checkbox{display:none!important}}
+.overview{margin-top:14px}.overview h3{font-size:1.17rem}.overview table{table-layout:fixed;min-width:0;margin-top:9px;border:1px solid var(--line)}.overview th,.overview td{padding:8px 9px;font-size:.87rem;overflow-wrap:anywhere}.overview th:first-child{width:22%}.overview th:nth-child(2){width:36%}.overview tbody th{background:#f2f8f7}.overview td p{margin-top:4px}.overview time{white-space:nowrap;font-variant-numeric:tabular-nums}.overview .date-line,.overview .next-note{font-size:.82rem;color:var(--muted)}.overview .date-line time{font-weight:650;color:var(--ink)}.overview .next-date{font-weight:700;color:var(--teal)}.overview .next-date.late{color:var(--warning)}.overview .scheduled{font-weight:700;padding-top:4px;border-top:1px solid var(--line)}.overview tr{break-inside:avoid}
+@media(max-width:530px){.overview th,.overview td{padding:7px 5px}.overview .status{font-size:.76rem;padding:2px 4px}.overview .date-line,.overview .next-note{font-size:.78rem}}
 .layout{display:grid;grid-template-columns:minmax(330px,.87fr) minmax(0,1.37fr);gap:20px;align-items:start}.panel{border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);box-shadow:0 5px 16px #15343e07;min-width:0}.panel-head{padding:20px 21px 15px;border-bottom:1px solid var(--line)}.panel-head p,.hint{color:var(--muted);font-size:.875rem;margin-top:5px}.results-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.fields{padding:16px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 13px}.full{grid-column:1/-1}label{display:block;min-width:0;font-size:.875rem;font-weight:700}label span{display:block;margin-bottom:5px}input:not([type=checkbox]),select{width:100%;min-width:0;min-height:42px;padding:7px 9px;background:#fff;color:var(--ink);border:1px solid #aebfc1;border-radius:7px;font-size:.9rem}input[type=date]{padding-inline:8px}input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px;margin:3px 7px 0 0;flex-shrink:0}.check{display:flex;align-items:flex-start;font-weight:500}.check span{margin:0}.checks{display:grid;gap:7px}.group{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:750;min-height:44px;padding:11px 20px;font-size:.94rem}.group[open]>summary{background:#f5f9f8}.group .fields{padding-top:13px}.actions{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:16px 20px}.error{color:#8c3023;background:#fff1ed;padding:11px 15px;margin:0 20px 15px;border-radius:8px;font-size:.9rem}
 .empty{padding:29px 22px 25px}.empty p{color:var(--muted);margin-top:6px}.empty ul{list-style:none;padding:0;margin:19px 0 0;display:grid;gap:0}.empty li{padding:10px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;font-size:.92rem}.empty li span{color:var(--muted);text-align:right}.result-body{padding:0 20px 14px}.result{border-bottom:1px solid var(--line);padding:14px 0}.result:last-child{border-bottom:0}.result-top{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;justify-content:space-between}.result p{margin-top:6px;font-size:.93rem;overflow-wrap:anywhere}.status{display:inline-block;border-radius:6px;padding:2px 8px;font-size:.82rem;font-weight:750;color:#3e545b;background:#eaf1f2}.status.ready{color:#065a4a;background:var(--mint)}.status.wait,.status.review{color:var(--warning);background:var(--warn-bg)}.meta{color:var(--muted);font-size:.85rem!important}.result details{margin-top:7px}.result details summary{padding:0;min-height:0;color:var(--teal);font-weight:650;font-size:.85rem}.result details p{margin-top:3px}.result a+a{margin-left:10px}.event-list{margin:14px 0 0;background:#eef7f4;border:1px solid #cbe5dc;border-radius:9px;padding:11px 13px}.event-list ul{padding-left:20px;margin:5px 0 0}.event-list li{font-size:.88rem}.event-list time{font-weight:750;font-variant-numeric:tabular-nums;margin-right:6px}.clinical-note{border-left:3px solid #b47927;background:#fcf5e9;margin:14px 0 0;padding:10px 12px;font-size:.9rem}.clinical-note p+p{margin-top:7px}
 .info{padding:21px 22px}.info p{margin-top:7px}.info>.hint{margin-bottom:13px}.table-scroll{overflow:auto;margin:14px 0 22px}.table-scroll:focus-visible{outline:3px solid #159c85}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--line);font-size:.92rem}thead th{background:var(--navy);color:white}tbody th{width:19%;background:#f2f8f7}td a,li a{font-size:.88rem}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin:10px 0}.source-list li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.source-list a{font-weight:700}.source-list span{display:block;font-size:.88rem;color:var(--muted)}
@@ -458,6 +460,60 @@ function doseHistory(data) {
   };
   return Object.fromEntries(Object.entries(records).map(([id,doses]) => [id,doses.filter(([,date]) => date)]));
 }
+const HISTORY_STATUS = {
+  flu:{no:['本季未接種','pending'],yes:['本季已接種','ready']},
+  covid:{never:['未曾接種','pending'],prior:['既往已接種，本季 0 劑','wait'],one:['本季已接種 1 劑','ready'],two:['本季已接種 2 劑','ready']},
+  pcv:{never:['未曾接種','pending'],conj:['已接種 PCV13／15','ready'],ppv:['已接種 PPV23','ready'],dual:['已接種 PCV13／15 ＋ PPV23','ready'],new:['已接種 PCV20／21','ready'],other:['曾接種，品項待查','wait']},
+  hep:{none:['未曾接種','pending'],partial:['已接種，療程未完成','wait'],first:['已完成第一輪','ready'],responder:['已接種，曾達抗體標準','ready'],second:['已完成兩輪','ready']},
+  rzv:{0:['尚未接種','pending'],1:['已接種 1／2 劑','wait'],2:['已完成 2 劑','ready']},
+  rsv:{no:['尚未接種','pending'],yes:['已接種 1 劑','ready']}
+};
+function overviewRows(analysis,data,history,reminders) {
+  return analysis.items.map(item => {
+    const {id} = item;
+    const [record,tone] = HISTORY_STATUS[id][data[id]] || ['接種史待查','review'];
+    const [start,,end] = item.events[0] || [];
+    const next = {title:item.label,start,end,tag:'最早參考日'};
+    switch (id) {
+      case 'flu':
+        if (item.tone === 'done') next.title = '下個流感季接種';
+        break;
+      case 'covid':
+        if (start) next.title = data.covid === 'one' ? '本季第 2 劑' : '本季首劑';
+        if (item.tone === 'done') next.title = data.covid === 'two' ? '下季依公告' : '本季公費追加未適用';
+        break;
+      case 'pcv':
+        if (item.tone === 'done') next.title = '依現行台灣方案無常規追加';
+        else if (start || item.tone === 'ready') next.title = '評估 PCV20／21 一劑';
+        break;
+      case 'hep':
+        if (start) {
+          next.title = '追蹤 anti-HBs 抗體';
+          next.tag = end === start ? '年度追蹤參考日' : '採檢參考窗口';
+        } else if (item.tone === 'done') next.title = '抗體達標，依風險追蹤';
+        else if (data.hep === 'partial' && item.label === '先核對接種紀錄') next.title = '核對劑次後接續';
+        break;
+      case 'rzv':
+        if (data.rzv === '2') next.title = '兩劑完成，無常規追加';
+        if (start) {
+          next.title = end < data.asOf ? '可儘早補第 2 劑' : '第 2 劑';
+          next.tag = end < data.asOf ? '原接種窗口' : '建議接種窗口';
+        }
+        break;
+      case 'rsv':
+        if (data.rsv === 'yes') next.title = '無常規年度追加';
+        break;
+    }
+    if (start) {
+      if (end && end < data.asOf) next.note = id === 'hep' ? '已過採檢參考日，請追蹤' : '已過建議窗口';
+      else if (id === 'hep') next.note = '此日期為抗體檢驗';
+      else if (item.tone === 'ready') next.note = '已達參考時點，仍須確認接種條件';
+    }
+    if (item.tone === 'ready' && !start) next.note = '實際日期待安排';
+    const scheduled = reminders.find(entry => entry.manual && (entry.id === id || (id === 'hep' && entry.id === 'antiHbs')));
+    return {id,name:GUIDES[id][0],record,tone,dates:history[id],next,scheduled};
+  });
+}
 function getReminders(analysis,data) {
   const reminders = analysis.items.flatMap(item => item.events.map(([date,label,end]) => {
     const overdue = end && end < data.asOf;
@@ -471,7 +527,7 @@ function getReminders(analysis,data) {
     const sameItem = data.followType === 'antiHbs' ? 'hep' : data.followType;
     const beforeWindow = reminders.some(entry => entry.id === sameItem && entry.date > data.followDate);
     const overdue = data.followDate < data.asOf;
-    reminders.push({id:data.followType,date:data.followDate,label:name+' 自訂追蹤',
+    reminders.push({id:data.followType,date:data.followDate,label:name+' 自訂追蹤',manual:true,
       status:overdue ? '追蹤日已過' : beforeWindow ? '早於參考時點，請核對' : '自訂日期',overdue,beforeWindow});
   }
   return reminders.sort((a,b) => a.date.localeCompare(b.date));
@@ -582,6 +638,67 @@ function detailLinks(keys) {
   links.append(...keys.map(sourceLink));
   return links;
 }
+function dateElement(date) {
+  const time = element('time',displayDate(date));
+  time.dateTime = date;
+  return time;
+}
+function renderOverview(rows,data) {
+  const section = element('section',undefined,'overview');
+  section.setAttribute('aria-labelledby','overview-heading');
+  const heading = element('h3','疫苗接種總表');
+  heading.id = 'overview-heading';
+  section.append(heading);
+  if (data.pulse || data.stage === 'tx' || data.ritux || data.nextRitux) {
+    section.append(element('p','移植或免疫治療可能影響接種時間，請合併查看下方個別時程。','hint'));
+  }
+  const table = element('table');
+  table.setAttribute('aria-labelledby','overview-heading');
+  const head = table.createTHead().insertRow();
+  for (const text of ['疫苗','已接種／實際日期','下次接種／追蹤']) {
+    const col = element('th',text);
+    col.scope = 'col';
+    head.append(col);
+  }
+  const body = table.createTBody();
+  for (const row of rows) {
+    const tr = body.insertRow();
+    const name = element('th',row.name);
+    name.scope = 'row';
+    tr.append(name);
+    const received = tr.insertCell();
+    received.append(element('span',row.record,'status '+row.tone));
+    for (const [label,date] of row.dates) {
+      const line = element('p',label+' ','date-line');
+      line.append(dateElement(date));
+      received.append(line);
+    }
+    if (!row.dates.length && (row.tone === 'ready' || row.tone === 'wait')) {
+      received.append(element('p','實際日期未填','date-line'));
+    }
+    const action = tr.insertCell();
+    action.append(element('strong',row.next.title));
+    const {start,end,tag,note} = row.next;
+    if (start) {
+      const dateLine = element('p',undefined,'next-date'+(end && end < data.asOf ? ' late' : ''));
+      dateLine.append(dateElement(start));
+      if (end && start !== end) dateLine.append(' 至 ',dateElement(end));
+      action.append(dateLine,element('p',tag,'next-note'));
+    }
+    if (note) action.append(element('p',note,'next-note'));
+    if (row.scheduled) {
+      const label = row.scheduled.id === 'antiHbs' ? '自訂採檢日' : '自訂接種／追蹤日';
+      const scheduled = element('p',label+' ','scheduled');
+      scheduled.append(dateElement(row.scheduled.date));
+      action.append(scheduled);
+      if (row.scheduled.overdue || row.scheduled.beforeWindow) {
+        action.append(element('p',row.scheduled.status,'next-note'));
+      }
+    }
+  }
+  section.append(table);
+  return section;
+}
 function renderReminders(reminders,asOf) {
   const block = element('section',undefined,'event-list');
   block.append(element('h3','追蹤提醒'));
@@ -666,6 +783,9 @@ function renderGuides() {
 function renderResult(analysis, data, demoButton) {
   const view = $('#results');
   view.replaceChildren();
+  const history = doseHistory(data);
+  const reminders = getReminders(analysis,data);
+  view.append(renderOverview(overviewRows(analysis,data,history,reminders),data));
   if (demoButton) {
     const [history, focus] = DEMO_NOTES[demoButton.dataset.demo];
     const summary = element('section',undefined,'case-summary');
@@ -682,7 +802,6 @@ function renderResult(analysis, data, demoButton) {
     if (analysis.notes.length) callout.append(detailLinks(['ids','tx','acr','rzv','tsn']));
     view.append(callout);
   }
-  const history = doseHistory(data);
   for (const item of analysis.items) {
     const card = element('article',undefined,'result');
     const line = element('div',undefined,'result-top');
@@ -697,7 +816,7 @@ function renderResult(analysis, data, demoButton) {
     card.append(element('p',item.detail,'meta'),details);
     view.append(card);
   }
-  view.append(renderReminders(getReminders(analysis,data),data.asOf));
+  view.append(renderReminders(reminders,data.asOf));
   $('#result-context').textContent = data.age+' 歲・'+STAGES[data.stage]+'・評估日 '+displayDate(data.asOf);
   $('#result-message').hidden = true;
   view.hidden = false;
