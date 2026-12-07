@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="成人慢性腎臟病、透析及腎移植的疫苗時程與台灣公費評估。">
+<title>CKD 疫苗接種導航</title>
+<style>
+:root{color-scheme:light;--navy:#102d37;--deep:#0c252e;--ink:#183038;--muted:#4e636a;--teal:#087361;--mint:#d6f0e8;--line:#d8e4e4;--paper:#fff;--bg:#f1f6f6;--warning:#784d0d;--warn-bg:#fbefdb;--radius:14px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.48;cursor:not-allowed}a{color:var(--teal);text-underline-offset:3px}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #159c85;outline-offset:3px}
+[hidden]{display:none!important}.wrap{max-width:1190px;margin:auto;padding-inline:28px}.skip{position:absolute;left:1rem;top:-5rem;background:white;padding:.6rem;z-index:5}.skip:focus{top:1rem}
+.hero{background:var(--navy);color:#fff;border-bottom:5px solid #48ba99}.hero .wrap{min-height:190px;display:flex;align-items:center;justify-content:space-between;gap:30px;padding-block:33px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.2;letter-spacing:.025em}h2{font-size:1.43rem;line-height:1.35}h3{font-size:1.07rem;line-height:1.45}.subtitle{margin-top:12px;color:#d7e8e9;letter-spacing:.02em}.version{border-left:1px solid #648087;padding-left:23px;min-width:165px;color:#d7e8e9;font-size:.88rem}.version strong{display:block;color:#fff;font-size:1rem;font-variant-numeric:tabular-nums}
+.nav-shell{background:#fff;border-bottom:1px solid var(--line)}.nav{display:flex;gap:28px;align-items:stretch;overflow-x:auto}.nav button{white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;padding:15px 0 12px;font-weight:700;color:var(--muted)}.nav button[aria-selected=true]{color:var(--teal);border-color:var(--teal)}
+main{padding-block:24px 40px}.demo{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:20px}.demo strong{font-size:.88rem;margin-right:4px}.secondary,.primary,.ghost{border-radius:8px;padding:8px 13px;border:1px solid var(--line);font-weight:700;font-size:.88rem;min-height:40px}.secondary{background:#fff;color:var(--ink)}.secondary:hover{border-color:#71a69b;background:#f4fbf8}.primary{background:var(--teal);color:white;border-color:var(--teal);padding-inline:17px}.primary:hover{background:#075b4d}.ghost{background:transparent;color:var(--muted);border-color:transparent}.ghost:hover{background:var(--bg)}
+.layout{display:grid;grid-template-columns:minmax(330px,.87fr) minmax(0,1.37fr);gap:20px;align-items:start}.panel{border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);box-shadow:0 5px 16px #15343e07;min-width:0}.panel-head{padding:20px 21px 15px;border-bottom:1px solid var(--line)}.panel-head p,.hint{color:var(--muted);font-size:.875rem;margin-top:5px}.results-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.fields{padding:16px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 13px}.full{grid-column:1/-1}label{display:block;min-width:0;font-size:.875rem;font-weight:700}label span{display:block;margin-bottom:5px}input:not([type=checkbox]),select{width:100%;min-width:0;min-height:42px;padding:7px 9px;background:#fff;color:var(--ink);border:1px solid #aebfc1;border-radius:7px;font-size:.9rem}input[type=date]{padding-inline:8px}input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px;margin:3px 7px 0 0;flex-shrink:0}.check{display:flex;align-items:flex-start;font-weight:500}.check span{margin:0}.checks{display:grid;gap:7px}.group{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:750;min-height:44px;padding:11px 20px;font-size:.94rem}.group[open]>summary{background:#f5f9f8}.group .fields{padding-top:13px}.actions{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:16px 20px}.error{color:#8c3023;background:#fff1ed;padding:11px 15px;margin:0 20px 15px;border-radius:8px;font-size:.9rem}
+.empty{padding:29px 22px 25px}.empty p{color:var(--muted);margin-top:6px}.empty ul{list-style:none;padding:0;margin:19px 0 0;display:grid;gap:0}.empty li{padding:10px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;font-size:.92rem}.empty li span{color:var(--muted);text-align:right}.result-body{padding:0 20px 14px}.result{border-bottom:1px solid var(--line);padding:14px 0}.result:last-child{border-bottom:0}.result-top{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;justify-content:space-between}.result p{margin-top:6px;font-size:.93rem;overflow-wrap:anywhere}.status{display:inline-block;border-radius:6px;padding:2px 8px;font-size:.82rem;font-weight:750;color:#3e545b;background:#eaf1f2}.status.ready{color:#065a4a;background:var(--mint)}.status.wait,.status.review{color:var(--warning);background:var(--warn-bg)}.meta{color:var(--muted);font-size:.85rem!important}.result details{margin-top:7px}.result details summary{padding:0;min-height:0;color:var(--teal);font-weight:650;font-size:.85rem}.result details p{margin-top:3px}.result a+a{margin-left:10px}.event-list{margin:14px 0 0;background:#eef7f4;border:1px solid #cbe5dc;border-radius:9px;padding:11px 13px}.event-list ul{padding-left:20px;margin:5px 0 0}.event-list li{font-size:.88rem}.event-list time{font-weight:750;font-variant-numeric:tabular-nums;margin-right:6px}.clinical-note{border-left:3px solid #b47927;background:#fcf5e9;margin:14px 0 0;padding:10px 12px;font-size:.9rem}.clinical-note p+p{margin-top:7px}
+.info{padding:21px 22px}.info p{margin-top:7px}.info>.hint{margin-bottom:13px}.table-scroll{overflow:auto;margin:14px 0 22px}.table-scroll:focus-visible{outline:3px solid #159c85}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--line);font-size:.92rem}thead th{background:var(--navy);color:white}tbody th{width:19%;background:#f2f8f7}td a,li a{font-size:.88rem}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin:10px 0}.source-list li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.source-list a{font-weight:700}.source-list span{display:block;font-size:.88rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padding-block:16px 25px}footer p+p{margin-top:4px}
+@media(max-width:830px){.layout{grid-template-columns:minmax(0,1fr)}.wrap{padding-inline:19px}.hero .wrap{min-height:156px;padding-block:24px}.nav{gap:22px}.panel-head{padding-inline:17px}.result-body,.fields{padding-inline:17px}}
+@media(max-width:530px){.wrap{padding-inline:14px}.hero .wrap{display:block}.version{border:0;padding:0;margin-top:14px}.version strong{display:inline;margin-left:6px}.subtitle{font-size:.92rem;margin-top:9px}.demo{gap:6px}.demo strong{flex-basis:100%}.secondary,.ghost{padding-inline:9px}.results-head{flex-wrap:wrap}.info{padding-inline:15px}.source-list{grid-template-columns:1fr}.nav button{font-size:.9rem}.nav{gap:18px}.actions,.group summary{padding-inline:16px}}
+@media print{body{background:#fff;color:#000;font-size:10pt}.hero{background:white;color:black;border-bottom:1px solid #555}.hero .wrap{min-height:0;padding-block:8px}.hero h1{font-size:19pt}.hero p,.version,.version strong{color:black}.hero .version{border:none}.wrap{max-width:none;padding-inline:0}.nav-shell,.demo,#form-panel,#print-button,.skip,footer{display:none!important}main{padding:9px}.layout{display:block}.panel{box-shadow:none;border:0}.panel-head,.result-body{padding-inline:0}.result{break-inside:avoid}.status{border:1px solid #aaa}.result details{display:none}.event-list,.clinical-note{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="hero"><div class="wrap">
+<div><h1>CKD 疫苗接種導航</h1><p class="subtitle">成人慢性腎臟病、HD／PD 與腎移植的接種時程</p></div>
+<p class="version">指引與公費規則查核日<strong>2026.12.07</strong></p>
+</div></header>
+<div class="nav-shell"><div class="wrap nav" role="tablist" aria-label="功能">
+<button type="button" id="tab-assess" role="tab" aria-controls="assess" aria-selected="true">個案評估</button>
+<button type="button" id="tab-guides" role="tab" aria-controls="guides" aria-selected="false" tabindex="-1">指引比較</button>
+<button type="button" id="tab-sources" role="tab" aria-controls="sources" aria-selected="false" tabindex="-1">參考來源</button>
+</div></div>
+<main id="main" class="wrap">
+<section id="assess" role="tabpanel" aria-labelledby="tab-assess">
+<div class="demo"><strong>載入示範個案</strong><button type="button" class="secondary" data-demo="pre">G4 未透析</button><button type="button" class="secondary" data-demo="hd">HD 抗體下降</button><button type="button" class="secondary" data-demo="pd">未滿 65 歲 PD</button><button type="button" class="secondary" data-demo="tx">腎移植後</button></div>
+<div class="layout">
+<section class="panel" id="form-panel">
+<div class="panel-head"><h2>個案資料</h2><p>年齡為評估日的足歲。未知的接種史可保留待查。</p></div>
+<form id="patient-form" autocomplete="off">
+<div class="fields">
+<label><span>年齡（歲）</span><input name="age" type="number" min="18" max="125" step="1" inputmode="numeric" placeholder="18 歲以上" required></label>
+<label><span>評估日期</span><input name="asOf" type="date" min="2020-01-01" max="2100-12-31" required></label>
+<label class="full"><span>目前腎臟狀態</span><select name="stage" required>
+<option value="">請選擇</option><option value="g1">CKD G1–G2</option><option value="g3a">CKD G3a</option><option value="g3b">CKD G3b</option><option value="g4">CKD G4</option><option value="g5">CKD G5，未透析</option><option value="hd">血液透析（HD）</option><option value="pd">腹膜透析（PD）</option><option value="waiting">腎移植候選者，尚未透析</option><option value="tx">已接受腎移植</option>
+</select></label>
+<div class="checks full">
+<label class="check"><input type="checkbox" name="nephrotic"><span>合併腎病症候群</span></label>
+<label class="check" id="plan-wrap"><input type="checkbox" name="dialysisPlanned"><span>預計開始透析</span></label>
+<label class="check"><input type="checkbox" name="indigenous"><span>具原住民身分</span></label>
+</div>
+</div>
+<details class="group">
+<summary>免疫抑制與公費風險條件</summary>
+<div class="fields">
+<label class="full"><span>中重度免疫抑制／免疫低下</span><select name="immune"><option value="">尚未評估</option><option value="no">無</option><option value="yes">有，經臨床評估</option></select></label>
+<label class="full"><span>符合台灣肺鏈公費 IPD 高風險條件</span><select name="ipd"><option value="">尚未查核</option><option value="no">否</option><option value="yes">是，已查核疾管署定義</option></select></label>
+<p class="hint full">肺鏈公費另有資格定義，包含器官移植、脾功能缺損、免疫功能不全、人工耳植入、腦脊髓液滲漏及部分近期癌症治療等。洗腎單獨不構成 19–64 歲公費資格。</p>
+<div class="checks full">
+<label class="check"><input type="checkbox" name="facility"><span>安養／長照等機構住民</span></label>
+<label class="check"><input type="checkbox" name="candidate"><span>正在等待腎移植（也適用於 HD／PD）</span></label>
+<label class="check"><input type="checkbox" name="pulse"><span>目前有急性排斥或脈衝免疫抑制</span></label>
+</div>
+<label><span>最近一次 rituximab</span><input name="ritux" type="date" min="1990-01-01"></label>
+<label><span>預定下次 rituximab</span><input name="nextRitux" type="date" min="1990-01-01"></label>
+<label class="full conditional" data-show="tx"><span>移植手術日期</span><input name="txDate" type="date" min="1990-01-01"></label>
+</div>
+</details>
+<details class="group" id="history">
+<summary>流感、新冠、肺鏈、帶狀疱疹與 RSV 接種史</summary>
+<div class="fields">
+<label class="full"><span>流感｜115 年度接種</span><select name="flu"><option value="">未知</option><option value="no">本季尚未接種</option><option value="yes">本季已接種</option></select></label>
+<label class="full"><span>COVID-19｜本季接種</span><select name="covid"><option value="">未知</option><option value="never">從未接種任何 COVID-19 疫苗</option><option value="prior">以前接種過，本季 0 劑</option><option value="one">本季已接種 1 劑</option><option value="two">本季已接種 2 劑</option></select></label>
+<label class="full conditional" data-show="covid"><span id="covid-date-label">最近一劑 COVID-19 日期</span><input name="covidDate" type="date" min="2020-12-01"></label>
+<label class="full"><span>肺炎鏈球菌｜接種史</span><select name="pcv"><option value="">未知</option><option value="never">從未接種</option><option value="conj">僅接種 PCV13／15</option><option value="ppv">僅接種 PPV23</option><option value="dual">已接種 PCV13／15 ＋ PPV23</option><option value="new">已接種 PCV20／21</option><option value="other">其他／多劑，需查紀錄</option></select></label>
+<label class="full conditional" data-show="pcv"><span>最近一劑肺鏈日期</span><input name="pcvDate" type="date" min="1990-01-01"></label>
+<label class="check full conditional" data-show="dual"><input type="checkbox" name="dualBefore65"><span>已確認在 65 歲前符合公費 IPD 高風險定義，且當時已完成兩種類疫苗</span></label>
+<label><span>帶狀疱疹｜RZV 劑數</span><select name="rzv"><option value="">未知</option><option value="0">0 劑</option><option value="1">1 劑</option><option value="2">2 劑</option></select></label>
+<label><span>RSV｜接種史</span><select name="rsv"><option value="">未知</option><option value="no">尚未接種</option><option value="yes">已接種 1 劑</option></select></label>
+<label class="full conditional" data-show="rzv"><span>RZV 第 1 劑日期</span><input name="rzvDate" type="date" min="2017-01-01"></label>
+<label class="check full conditional" data-show="rzv"><input type="checkbox" name="fastRzv"><span>醫師已評估採用免疫抑制族群縮短時程（1–2 個月）</span></label>
+</div>
+</details>
+<details class="group" id="hbv">
+<summary>B 型肝炎接種與抗體紀錄</summary>
+<div class="fields">
+<label><span>HBsAg</span><select name="hbsag"><option value="">未知</option><option value="negative">陰性</option><option value="positive">陽性</option></select></label>
+<label><span>Total anti-HBc</span><select name="antihbc"><option value="">未知</option><option value="negative">陰性</option><option value="positive">陽性</option></select></label>
+<label><span>Anti-HBs（mIU/mL）</span><input name="hbs" type="number" min="0" step="any" inputmode="decimal" placeholder="未檢驗可空白"></label>
+<label><span>Anti-HBs 檢驗日期</span><input name="hbsDate" type="date" min="1990-01-01"></label>
+<label class="full"><span>B 肝接種與反應紀錄</span><select name="hep"><option value="">未知</option><option value="none">未接種</option><option value="partial">接種中／尚未完成</option><option value="first">完成第一輪，未有達標紀錄</option><option value="responder">曾完整接種且確認達標</option><option value="second">已完成兩輪，末劑後仍待確認反應</option></select></label>
+<label class="full conditional" data-show="hep"><span>最近一次完整療程的末劑日期</span><input name="hepDate" type="date" min="1990-01-01"></label>
+<label class="full"><span>院內可用 B 肝疫苗</span><select name="hepBrand"><option value="engerix">Engerix-B</option><option value="recombivax">Recombivax HB／H-B-VAX II</option><option value="other">其他／未確認</option></select></label>
+</div>
+</details>
+<div class="actions"><button type="submit" class="primary">產生評估</button><button type="button" id="reset-button" class="ghost">清除資料</button></div>
+<p id="error" class="error" role="alert" hidden></p>
+</form>
+</section>
+<section class="panel" aria-labelledby="result-heading">
+<div class="panel-head results-head"><div><h2 id="result-heading" tabindex="-1">接種與追蹤建議</h2><p id="result-context">依接種史、風險與間隔檢視六種疫苗。</p></div><button type="button" id="print-button" class="secondary" disabled>列印評估</button></div>
+<div id="result-message" class="empty" role="status"><h3>輸入個案資料，或載入上方示範</h3><p>填寫日期後可換算適用的最早接種日或抗體追蹤時點。</p>
+<ul><li>流感 <span>每季 1 劑</span></li><li>COVID-19 <span>依本季劑次及追加資格</span></li><li>肺炎鏈球菌 <span>接種史與台灣公費條件</span></li><li>B 型肝炎 <span>接種療程與 anti-HBs</span></li><li>帶狀疱疹 <span>重組疫苗 2 劑</span></li><li>RSV <span>風險年齡與 1 劑時程</span></li></ul>
+</div>
+<div id="results" class="result-body" hidden></div>
+</section>
+</div>
+</section>
+<section id="guides" role="tabpanel" aria-labelledby="tab-guides" hidden><div class="panel info">
+<h2>各國指引比較</h2><p class="hint">以本次查核時點的成人接種建議及台灣公費方案為準。</p>
+<label for="guide-select"><span>查閱疫苗</span></label><select id="guide-select" style="max-width:260px"></select>
+<div id="guide-content"></div>
+</div></section>
+<section id="sources" role="tabpanel" aria-labelledby="tab-sources" hidden><div class="panel info"><h2>參考來源</h2><p class="hint">連結可開啟官方接種方案、醫學會指引及產品仿單。</p><ul class="source-list" id="source-list"></ul></div></section>
+</main>
+<footer class="wrap"><p>臨床輔助工具。實際接種依接種紀錄、禁忌、產品仿單和當日公費公告確認。</p><p>個案資料只在此頁的暫存狀態使用，重新載入即清除。</p></footer>
+<script>
+'use strict';
+
+const SOURCES = {
+  tsn: ['台灣腎臟病患疫苗接種建議指引', '台灣腎臟醫學會、台灣感染症醫學會，2026', 'https://www.tsn.org.tw/guide.html'],
+  kdigo: ['KDIGO CKD 指引', '2024 照護模式與 2012 第 4.6 節免疫接種建議', 'https://kdigo.org/guidelines/ckd-evaluation-and-management/'],
+  tx: ['KDIGO 腎移植候選者指引', 'MMR、水痘及移植前疫苗評估', 'https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2020-Transplant-Candidate-Guideline.pdf'],
+  twFlu: ['台灣疾管署｜115 年度流感疫苗', '成人公費實施對象及品項', 'https://www.cdc.gov.tw/Category/MPage/JNTC9qza3F_rgt9sRHqV2Q'],
+  twCovid: ['台灣疾管署｜本季 COVID-19 公費對象', '115–116 年度，含洗腎及免疫低下追加劑', 'https://www.cdc.gov.tw/Category/Page/2Fx-68M6m7mn8dDmLi_SwQ'],
+  twCovidDays: ['台灣疾管署｜COVID-19 接種時程', '成人前劑至少 84 天，符合條件者追加間隔至少 180 天', 'https://www.cdc.gov.tw/Category/QAPage/JCyOJznV52tt35_bDBeHfA'],
+  twPcv: ['台灣疾管署｜成人肺炎鏈球菌疫苗', '115 年 8 月 10 日起適用的公費接種規則', 'https://www.cdc.gov.tw/Category/Page/U_hY1WCfa5BU6fuqW9FIXg'],
+  usPcv: ['美國 CDC｜肺鏈風險與接種史', '成人風險分組及 PCV15、20、21 時程', 'https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/risk-indications.html'],
+  ukPcv: ['英國 UKHSA｜Green Book 肺鏈章', '進階腎病的 PCV20 與每 5 年再接種', 'https://assets.publishing.service.gov.uk/media/6ae847aeec36e258a19984ea/Green_Book_chapter_Pneumococcal_16-10-26.pdf'],
+  ukSchedule: ['英國 UKHSA｜常規接種時程', 'CKD G3–G5 流感與 G4–G5 肺鏈、B 肝', 'https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule/complete-routine-immunisation-schedule-from-1-july-2026'],
+  caPcv: ['加拿大 PHAC｜肺炎鏈球菌疫苗', 'CKD 風險與 PCV20／21 時程', 'https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-16-pneumococcal-vaccine.html'],
+  auPcv: ['澳洲 ATAGI｜肺鏈風險與公費', '腎功能與腎病症候群的臨床及公費門檻', 'https://immunisationhandbook.health.gov.au/resources/tables/table-risk-conditions-for-pneumococcal-vaccination-and-eligibility-for-nip-funding'],
+  auDose: ['澳洲 ATAGI｜成人 PCV21 時程', '單劑與既往接種間隔', 'https://immunisationhandbook.health.gov.au/recommendations/adults-aged-18-years-with-a-risk-condition-are-recommended-to-receive-pneumococcal-vaccine'],
+  hep: ['美國 ACIP｜B 型肝炎疫苗及抗體', '透析劑量、末劑後檢驗與每年抗體追蹤', 'https://www.cdc.gov/mmwr/volumes/67/rr/rr6701a1.htm'],
+  caHep: ['加拿大 PHAC｜B 型肝炎疫苗', '慢性腎病、HD／PD 與抗體追蹤', 'https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-7-hepatitis-b-vaccine.html'],
+  engerix: ['台灣 Engerix-B 中文仿單', '腎功能不全與血液透析劑量', 'https://tw.gsk.com/media/hmyd2cpj/engerix-b-pi_1121121.pdf'],
+  rzv: ['美國 CDC｜免疫低下成人 Shingrix', '接種劑次、anti-CD20 及移植後時程', 'https://www.cdc.gov/shingles/hcp/vaccine-considerations/immunocompromised-adults.html'],
+  twRsv: ['台灣疾管署｜RSV 疫苗', '一般成人自費建議', 'https://www.cdc.gov.tw/Category/Page/HMYG9wwEPFHjjpE8D6R31Q'],
+  usRsv: ['美國 CDC｜成人 RSV 疫苗', '年齡、透析風險及單劑時程', 'https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html'],
+  caRsv: ['加拿大 PHAC／NACI｜RSV 疫苗', '成人透析納入 ≥18 歲高風險組', 'https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/respiratory-syncytial-virus.html'],
+  who: ['WHO｜COVID-19 疫苗', '高風險與免疫低下成人的接種頻率', 'https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-(covid-19)-vaccines'],
+  ids: ['IDSA｜免疫低下者呼吸道疫苗指引', '2026–27 流感、COVID-19、RSV 與移植時程', 'https://www.idsociety.org/practice-guideline/Seasonal-RTI-Vaccinations-in-Immunocompromised-Patients/'],
+  acr: ['ACR｜自體免疫疾病疫苗指引', 'Rituximab 與非活性疫苗的時機', 'https://rheumatology.org/press-releases/new-guideline-introduces-recommendations-for-vaccinations-in-patients-with-rheumatic-and-musculoskeletal-diseases'],
+  tdap: ['美國 CDC｜成人疫苗時程備註', 'Tdap／Td 及其他常規疫苗', 'https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html']
+};
+
+const GUIDES = {
+  flu: ['流感', [
+    ['KDIGO／台灣醫學會', '所有成人 CKD、慢性透析與腎移植，每年 1 劑注射型非活性疫苗。台灣共識可優先考慮適齡高劑量或含佐劑產品。', ['kdigo','tsn']],
+    ['英國 UKHSA', '腎病臨床風險組從 CKD G3 起，每年接種。', ['ukSchedule']],
+    ['台灣疾管署', '115 年度具符合規定的腎病就醫紀錄可依高風險慢性病條件接種。公費佐劑型產品優先提供指定機構內 ≥65 歲長者。', ['twFlu']],
+    ['IDSA', '固體器官移植受者宜術前 ≥2 週或術後約 ≥1 個月接種，避開急性排斥或脈衝免疫抑制。', ['ids']]
+  ]],
+  covid: ['COVID-19', [
+    ['台灣醫學會', 'CKD、HD 與腎移植每年 2 劑，通常相隔 6 個月。特殊臨床情境可由醫師評估最短 2 個月。', ['tsn']],
+    ['WHO', '較高齡合併重大共病（含腎病）與中重度免疫低下者，每年至少 1 劑，優先考慮相隔約 6 個月的 2 劑。', ['who']],
+    ['台灣疾管署', '115–116 年度成人本季首劑距既往最近一劑 ≥84 天。透析、移植、符合免疫低下資格、≥65 歲及 ≥55 歲原住民，距本季首劑 ≥180 天可再接種 1 劑。', ['twCovid','twCovidDays']],
+    ['IDSA', '移植術前 ≥2 週或術後 ≥3 個月通常較佳。社區高流行或個人風險高時可個別調整。', ['ids']]
+  ]],
+  pcv: ['肺炎鏈球菌', [
+    ['美國 CDC／ACIP', '≥50 歲常規接種。19–49 歲慢性腎衰竭或腎病症候群依風險接種。PCV20／21 單劑，或 PCV15 後通常 ≥1 年接 PPSV23，特定免疫低下等條件可考慮最短 8 週。', ['usPcv']],
+    ['英國 UKHSA', 'G4–G5、腎病症候群、透析及腎移植列為腎臟風險條件，PCV20 每 5 年再接種。', ['ukPcv']],
+    ['加拿大 PHAC', '成人 CKD，特別是 G4–G5、腎病症候群、透析或腎移植者，依風險接種 PCV20／21 單劑。', ['caPcv']],
+    ['澳洲 ATAGI', 'eGFR <30 或持續／反覆腎病症候群可接種 PCV21 單劑。腎功能公費門檻是 eGFR <15，含透析。曾接種其他肺鏈疫苗通常間隔至少 12 個月。', ['auPcv','auDose']],
+    ['台灣醫學會與疾管署', '專家共識建議成人 CKD 檢視肺鏈疫苗。115 年 8 月 10 日起公費對象可用 PCV20／21。未滿 65 歲洗腎須另符合年齡身分或指定 IPD 高風險條件。', ['tsn','twPcv']]
+  ]],
+  hep: ['B 型肝炎', [
+    ['美國 ACIP', '成人透析 Engerix-B 40 μg，0／1／2／6 個月，或 Recombivax HB 透析用 40 μg，0／1／6 個月。末劑後 1–2 個月驗抗體；曾達標的 HD 患者每年追蹤。', ['hep']],
+    ['加拿大 PHAC', '慢性腎病及 HD／PD 納入接種與抗體追蹤，較高劑量依產品選擇。', ['caHep']],
+    ['英國 UKHSA', '預期可能需要透析或腎移植時即規劃，通常為 G4–G5。', ['ukSchedule']],
+    ['台灣醫學會', '及早接種。未透析且未曾接種者可採標準成人三劑。慢性透析、腎移植及預期透析者依臨床狀態與品項適應症選擇高劑量方案。', ['tsn','engerix']]
+  ]],
+  rzv: ['帶狀疱疹', [
+    ['台灣醫學會', '≥18 歲 CKD 或慢性透析接種重組疫苗 2 劑，間隔 2–6 個月。', ['tsn']],
+    ['美國 CDC／ACIP', '一般 ≥50 歲，免疫低下 ≥19 歲。須縮短時程的免疫低下成人可採 1–2 個月。移植術前優先，術前未打時術後 6–12 個月且移植腎穩定時安排。', ['rzv']]
+  ]],
+  rsv: ['RSV', [
+    ['台灣醫學會', '≥50 歲 CKD 或腎移植者評估 1 劑。', ['tsn']],
+    ['台灣疾管署', '一般自費建議 ≥75 歲或 60–74 歲高風險成人。低於該年齡者依平台最新公告及個別疫苗仿單評估。', ['twRsv']],
+    ['美國 CDC', '≥75 歲或 50–74 歲高風險（含末期腎病與透析）接種 1 劑，無常規年度追加。', ['usRsv']],
+    ['加拿大 PHAC／NACI', '≥18 歲透析患者可依高風險指引接種 1 劑。', ['caRsv']]
+  ]]
+};
+
+const POLICY = { fluStart: '2026-10-01', pcvStart: '2026-08-10', reviewed: '2026-12-07' };
+const STAGES = {g1:'CKD G1–G2',g3a:'CKD G3a',g3b:'CKD G3b',g4:'CKD G4',g5:'CKD G5 未透析',hd:'血液透析',pd:'腹膜透析',waiting:'腎移植候選者',tx:'腎移植後'};
+const DEMOS = {
+  pre:{age:58,asOf:POLICY.reviewed,stage:'g4',dialysisPlanned:true,immune:'no',ipd:'no',flu:'no',covid:'prior',covidDate:'2026-08-27',pcv:'never',rzv:'1',rzvDate:'2026-11-07',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:0,hep:'none',hepBrand:'engerix'},
+  hd:{age:70,asOf:POLICY.reviewed,stage:'hd',immune:'no',ipd:'no',flu:'yes',covid:'one',covidDate:'2026-10-07',pcv:'conj',pcvDate:'2026-10-12',rzv:'2',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:6,hbsDate:'2026-11-25',hep:'responder'},
+  pd:{age:46,asOf:POLICY.reviewed,stage:'pd',immune:'no',ipd:'no',flu:'no',covid:'never',pcv:'never',rzv:'0',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:2,hbsDate:'2026-12-01',hep:'first',hepDate:'2026-10-20',hepBrand:'engerix'},
+  tx:{age:53,asOf:POLICY.reviewed,stage:'tx',txDate:'2026-09-15',immune:'yes',flu:'no',covid:'prior',covidDate:'2026-05-08',pcv:'never',rzv:'0',rsv:'no',hbsag:'negative',antihbc:'positive',hbs:72,hbsDate:'2026-10-15',hep:''}
+};
+
+const parseDay = value => new Date(value + 'T00:00:00Z');
+const dateKey = date => date.toISOString().slice(0,10);
+function addDays(value, days) {
+  const date = parseDay(value);
+  date.setUTCDate(date.getUTCDate() + days);
+  return dateKey(date);
+}
+function addMonths(value, months) {
+  const date = parseDay(value);
+  const day = date.getUTCDate();
+  date.setUTCDate(1);
+  date.setUTCMonth(date.getUTCMonth() + months);
+  const last = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 0)).getUTCDate();
+  date.setUTCDate(Math.min(day, last));
+  return dateKey(date);
+}
+const displayDate = value => value.replaceAll('-', '/');
+function taipeiToday() {
+  const parts = new Intl.DateTimeFormat('en', {timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts();
+  const fields = Object.fromEntries(parts.map(({type,value}) => [type,value]));
+  return [fields.year,fields.month,fields.day].join('-');
+}
+
+const result = (id, tone, label, message, detail, sources, events = []) =>
+  ({id,tone,label,message,detail,sources,events});
+
+function evaluateFlu(d) {
+  const base = '成人 CKD 每年接種 1 劑適齡注射型非活性疫苗。';
+  if (d.asOf < POLICY.fluStart) return result('flu','review','評估日早於本季',base,'查閱評估日所屬年度計畫。',['tsn','twFlu']);
+  if (d.flu === 'yes') return result('flu','done','本季已接種',base,'下一流感季再檢視。',['tsn','twFlu']);
+  if (!d.flu) return result('flu','review','先查接種史',base,'核對本季接種紀錄及腎病就醫紀錄。',['tsn','twFlu']);
+  return result('flu','ready','本季可評估接種',base,
+    d.age >= 65 && d.facility ? '依機構類型核對公費佐劑型疫苗資格與供應。' : '具符合規定的腎病就醫紀錄或其他公費身分時，可依本季計畫接種。',
+    ['tsn','twFlu']);
+}
+function evaluateCovid(d) {
+  const refs = ['twCovid','twCovidDays','tsn'];
+  if (d.asOf < POLICY.fluStart) return result('covid','review','評估日早於本季','請依評估日所屬年度查核 COVID-19 計畫。','此頁計算 115–116 年度規則。',refs);
+  if (!d.covid) return result('covid','review','先查接種史','核對本季接種劑次與最近接種日期。','本季首劑與既往最近一劑至少相隔 84 天。符合第二劑資格者，與本季首劑至少相隔 180 天。',refs);
+  if (d.covid === 'two') return result('covid','done','本季已接種 2 劑','依輸入紀錄，本季已接種兩劑。','按後續年度公告追蹤。',refs);
+  const second = d.covid === 'one';
+  const canReceiveSecond = d.age >= 65 || (d.indigenous && d.age >= 55) || d.dialysis || d.transplant || d.immune === 'yes';
+  if (second && !canReceiveSecond) return result('covid',d.immune ? 'done' : 'review',d.immune ? '本季首劑已接種' : '追加資格待確認',
+    '現有資料未顯示符合本季公費追加資格。','台灣腎臟病疫苗共識另有每年兩劑的臨床建議。先查核免疫低下及其他公費條件。',refs);
+  const days = second ? 180 : 84;
+  const dose = second ? '本季第 2 劑' : '本季首劑';
+  const policyDetail = second ? '本季首劑滿 180 天可追加。' : '確認腎臟疾病就醫紀錄或其他公費身分。若曾接種，距前劑至少 84 天。';
+  if (d.covid !== 'never' && !d.covidDate) return result('covid','review','接種日期待查','查明最近接種日期，再計算'+dose+'。',policyDetail,refs);
+  const due = d.covidDate ? addDays(d.covidDate,days) : POLICY.fluStart;
+  const earliest = due < POLICY.fluStart ? POLICY.fluStart : due;
+  return result('covid',earliest > d.asOf ? 'wait' : 'ready',earliest > d.asOf ? '間隔未達' : '間隔已達',
+    dose+'可依接種計畫評估。最早 '+displayDate(earliest)+'。',
+    policyDetail+'目前日期僅反映公費間隔，免疫治療或近期感染者另評估接種時機。',refs,
+    [[earliest,'COVID-19 '+dose+'公費間隔達標日']]);
+}
+function pcvFunding(d) {
+  if (d.age >= 65) return '符合 ≥65 歲年齡條件';
+  if (d.indigenous && d.age >= 55) return '符合 55–64 歲原住民條件';
+  if (d.age >= 19 && d.ipdHigh) return '符合指定 IPD 高風險條件';
+  if (d.age >= 19 && !d.ipd) return '尚須確認指定 IPD 高風險資格';
+  return '按目前輸入未符合公費對象條件';
+}
+function evaluatePcv(d) {
+  const refs = ['twPcv','tsn'];
+  if (d.asOf < POLICY.pcvStart) return result('pcv','review','評估日早於此版方案','請依評估日當時有效的肺鏈公費接種計畫核對。','本頁採用 2026/08/10 起的台灣公費方案。',refs);
+  const qualifies = d.age >= 65 || (d.indigenous && d.age >= 55) || (d.age >= 19 && d.ipdHigh);
+  const funding = pcvFunding(d)+'。';
+  const risk = d.advanced || d.nephrotic || d.immune === 'yes' || d.transplant;
+  const priority = risk ? '目前腎臟狀態或併存風險支持優先檢視疫苗。' : '台灣專家共識建議成人 CKD 檢視肺鏈疫苗。';
+  if (!d.pcv || d.pcv === 'other') return result('pcv','review','先查完整接種史',priority,funding+' 請查最近品項、日期與完整劑次。',refs);
+  if (d.pcv === 'new') return result('pcv','done','已打新型 PCV','依台灣現行公費方案，PCV20／21 已完整。',funding,refs);
+  if (d.pcv === 'dual') {
+    if (!(qualifies && d.age >= 65 && d.dualBefore65)) {
+      return result('pcv','done','既往療程已完成','依台灣公費方案，PCV13／15 加 PPV23 通常已完整。',funding+' 65 歲前屬指定 IPD 高風險且完成兩類者，到 65 歲且距前劑滿 5 年可追加。',refs);
+    }
+    if (!d.pcvDate) return result('pcv','review','缺前劑日期','已勾選 65 歲前 IPD 例外。查明前劑日期以確認 5 年間隔。',funding,refs);
+    const due = addMonths(d.pcvDate,60);
+    const canGive = due <= d.asOf;
+    return result('pcv',canGive ? 'ready' : 'wait',canGive ? '符合公費追加條件' : '間隔未達',
+      '依 65 歲前 IPD 例外評估追加 PCV20／21 一劑。前劑滿 5 年日 '+displayDate(due)+'。',
+      funding+' 追加當天仍須年滿 65 歲。',refs,
+      [[due,'肺鏈前劑滿 5 年，另須年滿 65 歲']]);
+  }
+  if (d.pcv === 'never') return result('pcv','ready',qualifies ? '符合公費對象' : '可評估接種',
+    '可評估 PCV20 或 PCV21 單劑。',funding+' '+priority,refs);
+  const short = d.pcv === 'conj' && (d.ipdHigh || (d.age >= 65 && (d.facility || d.dialysis)));
+  const interval = short ? '至少 8 週' : '至少 1 年';
+  const uncertain = d.pcv === 'conj' && !short && !d.ipd ? ' 若查核符合指定 IPD 高風險，間隔可縮為 8 週。' : '';
+  const explanatoryText = funding+' 此版公費間隔為'+interval+'。'+uncertain;
+  if (!d.pcvDate) return result('pcv','review','缺前劑日期','查明肺鏈前劑日期後評估 PCV20／21。',explanatoryText,refs);
+  const due = short ? addDays(d.pcvDate,56) : addMonths(d.pcvDate,12);
+  const canGive = due <= d.asOf;
+  return result('pcv',canGive ? 'ready' : 'wait',canGive ? '參考間隔已達' : '參考間隔未達',
+    '前劑間隔達標日 '+displayDate(due)+'。',explanatoryText+' 以評估日已確認的資格換算。',refs,
+    [[due,qualifies ? '肺鏈公費前劑間隔達標日' : '肺鏈前劑參考間隔日，公費另核對']]);
+}
+
+function hbvSchedule(d) {
+  const high = d.dialysis || d.transplant || d.dialysisPlanned;
+  if (d.hepBrand === 'engerix') return high
+    ? 'Engerix-B 40 μg／劑（2 × 20 μg），第 0、1、2、6 個月。'
+    : '台灣共識的標準成人 Engerix-B 20 μg／劑，第 0、1、6 個月。若屬進階腎功能不全或預計透析，可依仿單考慮高劑量。';
+  if (d.hepBrand === 'recombivax') return high
+    ? 'Recombivax HB／H-B-VAX II 透析用劑型 40 μg／劑，第 0、1、6 個月。確認院內有對應劑型。'
+    : '台灣共識的標準成人 H-B-VAX II 10 μg／劑，第 0、1、6 個月。若屬進階腎功能不全，依產品及臨床評估選擇劑型。';
+  return '確認品項與適應症後再排療程。';
+}
+function evaluateHep(d) {
+  const refs = ['hep','caHep','engerix','tsn'];
+  const schedule = hbvSchedule(d);
+  const monitoring = '末劑後 1–2 個月驗 anti-HBs，≥10 mIU/mL 為達標。';
+  if (d.hbsag === 'positive') return result('hep','review','HBsAg 陽性','依感染狀態與透析院感流程處理。','安排 HBV 臨床評估。',refs);
+  if (d.antihbc === 'positive') return result('hep','review','anti-HBc 陽性','判讀既往感染或其他血清學型態。','合併免疫抑制或移植時，另評估 HBV 再活化、監測及抗病毒預防。',refs);
+  if (d.hbsag !== 'negative' || d.antihbc !== 'negative' || d.hbs === '') {
+    return result('hep','review','血清學待查','補齊 HBsAg、total anti-HBc 與定量 anti-HBs。','若已完成接種，依適應症於末劑後 1–2 個月測抗體。',refs);
+  }
+  const titre = Number(d.hbs);
+  if (titre >= 10) {
+    const annual = d.dialysis || d.transplant;
+    const date = annual && d.hbsDate ? addMonths(d.hbsDate,12) : '';
+    const overdue = date && date <= d.asOf;
+    return result('hep',overdue ? 'review' : 'done',overdue ? '抗體追蹤已到期' : '目前抗體達標',
+      'Anti-HBs '+titre+' mIU/mL。'+(date ? ' 最近檢驗日起一年 '+displayDate(date)+'。' : ''),
+      annual ? '透析個案宜每年追蹤。移植後依移植團隊時程，必要時較早檢測。' : '按後續進展、暴露風險與免疫抑制狀態再評估。',
+      refs,date ? [[date,'B 肝 anti-HBs 年度追蹤參考日']] : []);
+  }
+  if (d.hep === 'responder') {
+    if (d.dialysis || d.transplant || d.dialysisPlanned) return result('hep','ready','評估追加 1 劑','曾達標，現 anti-HBs '+titre+' mIU/mL。可依高風險照護方案追加 1 劑。','HD 常規按年追蹤，PD 或移植患者依臨床方案追蹤。確認抗體檢驗採樣與日期。',refs);
+    return result('hep','review','依暴露風險評估','曾達標，現 anti-HBs '+titre+' mIU/mL。','非慢性透析 CKD 不須全面追加，預期透析或有其他暴露風險時可個別評估。',refs);
+  }
+  if (d.hep === 'first' || d.hep === 'second') {
+    if (!d.hepDate) return result('hep','review','缺末劑日期','先確認完整療程末劑及採檢日期，再判定疫苗反應。',monitoring,refs);
+    const begin = addMonths(d.hepDate,1);
+    const end = addMonths(d.hepDate,2);
+    const inWindow = d.hbsDate && d.hbsDate >= begin && d.hbsDate <= end;
+    const window = displayDate(begin)+' 至 '+displayDate(end);
+    if (!inWindow) return result('hep','review','需確認正確採檢時點','末劑後標準採檢區間 '+window+'。','現有低抗體缺採檢日期或不在標準區間。核對紀錄與臨床狀況後決定複驗及補打。',refs,
+      [[begin,'B 肝末劑後 1–2 個月採檢窗口起日']]);
+    if (d.hep === 'second') return result('hep','review','兩輪後仍未達標','核對兩輪療程與血清學，評估為疫苗低反應／無反應者。','按透析院感及暴露後處置流程規劃。',refs);
+    return result('hep','ready','可安排第二輪','首輪完整療程後按時驗得 anti-HBs <10 mIU/mL。',schedule+' '+monitoring,refs);
+  }
+  if (d.hep === 'none') return result('hep','ready','可開始疫苗療程','血清學顯示易感，且輸入為未接種。',schedule+' '+monitoring,refs);
+  return result('hep','review','先核對接種紀錄','目前 anti-HBs <10 mIU/mL。',d.hep === 'partial' ? '確認已接種品項、劑次與日期，依既往有效劑次接續。'+monitoring : '釐清是未接種、療程未完成、初次無反應或曾應答後下降。',refs);
+}
+
+function evaluateRzv(d) {
+  const refs = ['tsn','rzv'];
+  if (!d.rzv) return result('rzv','review','先查接種史','台灣 CKD 專家共識建議成人 RZV 兩劑。','通常間隔 2–6 個月，請核對品項是否為重組疫苗。',refs);
+  if (d.rzv === '2') return result('rzv','done','已完成 2 劑','依輸入紀錄，RZV 兩劑已完成。','曾患帶狀疱疹或打過舊活疫苗，仍可依重組疫苗接種指引評估。',refs);
+  if (d.rzv === '0') return result('rzv','ready','可評估重組疫苗','台灣 CKD 專家共識建議成人 RZV 兩劑。','一般間隔 2–6 個月。依年齡、免疫適應症與仿單評估。',refs);
+  if (!d.rzvDate) return result('rzv','review','缺第 1 劑日期','查明 RZV 第 1 劑日期後評估接續第 2 劑。','通常間隔 2–6 個月。',refs);
+  const early = (d.immune === 'yes' || d.transplant) && d.fastRzv;
+  const start = addMonths(d.rzvDate,early ? 1 : 2);
+  const end = addMonths(d.rzvDate,early ? 2 : 6);
+  const overdue = d.asOf > end;
+  return result('rzv',d.asOf < start ? 'wait' : 'ready',d.asOf < start ? '未到接種窗口' : overdue ? '可儘早補第 2 劑' : '已到接種窗口',
+    '第 2 劑建議窗口 '+displayDate(start)+' 至 '+displayDate(end)+'。',
+    (early ? '依已確認的免疫抑制縮短時程。' : '採一般 2–6 個月時程。')+' 超過窗口可補第 2 劑，無須重啟。',
+    refs,[[start,'RZV 第 2 劑參考窗口起日']]);
+}
+
+function evaluateRsv(d) {
+  const refs = ['tsn','twRsv','usRsv','caRsv'];
+  if (d.rsv === 'yes') return result('rsv','done','已接種 1 劑','目前無常規年度追加建議。','依後續指引更新追蹤。',refs);
+  if (!d.rsv) return result('rsv','review','先查接種史','查核是否已接種 RSV 疫苗。','各國對透析及免疫抑制成人的接種年齡門檻不同。',refs);
+  if (d.age >= 60) return result('rsv','ready','可評估自費 1 劑','符合台灣疾管署成人年齡／慢性腎病風險建議。','確認產品適應症及接種時機。',refs);
+  if (d.age >= 50) return result('rsv','ready','可依醫學會評估','台灣腎臟病疫苗共識建議 ≥50 歲 CKD 或腎移植者評估 1 劑。','依實際可用品項、核准年齡及高風險適應症確認。',refs);
+  if (d.dialysis || d.transplant || d.immune === 'yes') return result('rsv','review','依個人風險與仿單','年齡未達台灣腎臟病共識的一般 CKD 起始門檻。','加拿大對 ≥18 歲透析者另有接種建議。依國內個別產品適應症、風險及移植團隊意見評估。',refs);
+  return result('rsv','done','依年齡追蹤','按目前資料，尚未達台灣腎臟病共識的一般 CKD 起始門檻。','若日後新增高風險條件，重新評估。',refs);
+}
+
+function clinicalNotes(d) {
+  const notes = [];
+  if (d.pulse) notes.push('有急性排斥或脈衝免疫抑制。接種排程由主治團隊確認，以下日期只反映一般間隔。');
+  if (d.candidate || d.stage === 'waiting') notes.push('等待腎移植時盤點疫苗。適合補 MMR／水痘活疫苗者，移植前至少 4 週完成。非活性疫苗在可行時安排於手術至少 2 週前。');
+  if (d.transplant) {
+    const date = offset => d.txDate ? '（'+displayDate(addMonths(d.txDate,offset))+'）' : '';
+    notes.push('移植後避開急性排斥或脈衝免疫抑制期。IDSA 流感季約術後 1 個月'+date(1)+'、COVID-19 通常至少 3 個月'+date(3)+'。台灣共識 RZV、肺鏈與 RSV 若術前未接種，可於術後 6–12 個月且免疫抑制穩定時評估。移植後常規避免活疫苗。');
+  }
+  if (d.ritux || d.nextRitux) {
+    const last = d.ritux ? ' 距最近一劑滿 6 個月日為 '+displayDate(addMonths(d.ritux,6))+'。' : '';
+    const next = d.nextRitux ? ' RZV 距預定下次投藥約 4 週的參考日為 '+displayDate(addDays(d.nextRitux,-28))+'。' : '';
+    notes.push('Rituximab：流感按季。ACR 建議其他常規非活性疫苗盡量在距上一劑至少 6 個月且接近下次療程時安排。如病況允許，由治療團隊協調接種後至少 2 週再投藥。'+last+next);
+  }
+  return notes;
+}
+function evaluate(data) {
+  const d = {...data,age:Number(data.age)};
+  d.dialysis = d.stage === 'hd' || d.stage === 'pd';
+  d.transplant = d.stage === 'tx';
+  d.advanced = d.dialysis || d.stage === 'g4' || d.stage === 'g5';
+  d.ipdHigh = d.ipd === 'yes' || d.transplant;
+  return {
+    items:[evaluateFlu(d),evaluateCovid(d),evaluatePcv(d),evaluateHep(d),evaluateRzv(d),evaluateRsv(d)],
+    notes:clinicalNotes(d)
+  };
+}
+
+const $ = selector => document.querySelector(selector);
+const form = $('#patient-form');
+const fields = form.elements;
+const toggle = (name, shown) => {
+  document.querySelectorAll('[data-show="'+name+'"]').forEach(wrapper => {
+    wrapper.hidden = !shown;
+    wrapper.querySelectorAll('input,select').forEach(input => { input.disabled = !shown; });
+  });
+};
+function syncFields() {
+  const dialysis = ['hd','pd'].includes(fields.stage.value);
+  $('#plan-wrap').hidden = dialysis;
+  fields.dialysisPlanned.disabled = dialysis;
+  toggle('tx',fields.stage.value === 'tx');
+  toggle('pcv',['conj','ppv','dual'].includes(fields.pcv.value));
+  toggle('dual',fields.pcv.value === 'dual');
+  toggle('covid',['prior','one'].includes(fields.covid.value));
+  toggle('rzv',fields.rzv.value === '1');
+  toggle('hep',['first','second','responder'].includes(fields.hep.value));
+  $('#covid-date-label').textContent = fields.covid.value === 'one' ? '本季第 1 劑 COVID-19 日期' : '最近一劑 COVID-19 日期';
+}
+function readForm() {
+  const data = {};
+  for (const control of fields) {
+    if (control.name) data[control.name] = control.disabled ? '' : control.type === 'checkbox' ? control.checked : control.value;
+  }
+  return data;
+}
+function validateData(d) {
+  const past = {pcvDate:'肺鏈接種',rzvDate:'RZV 接種',covidDate:'COVID-19 接種',hbsDate:'anti-HBs 檢驗',hepDate:'B 肝末劑',txDate:'移植',ritux:'前次 rituximab'};
+  for (const [key, name] of Object.entries(past)) {
+    if (d[key] && d[key] > d.asOf) return [key,name+'日期不能晚於評估日。'];
+  }
+  if (d.covid === 'one' && d.covidDate && d.covidDate < POLICY.fluStart) return ['covidDate','本季首劑日期不可早於 2026/10/01。請核對疫苗紀錄。'];
+  if (d.nextRitux && d.nextRitux < d.asOf) return ['nextRitux','預定下次 rituximab 日期不能早於評估日。'];
+  return null;
+}
+function element(tag, content, className) {
+  const node = document.createElement(tag);
+  if (content !== undefined) node.textContent = content;
+  if (className) node.className = className;
+  return node;
+}
+function sourceLink(key) {
+  const [title,,url] = SOURCES[key];
+  const link = element('a',title);
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  return link;
+}
+function detailLinks(keys) {
+  const links = element('p',undefined,'meta');
+  links.append(...keys.map(sourceLink));
+  return links;
+}
+function renderGuides() {
+  const [label, rows] = GUIDES[$('#guide-select').value];
+  const region = element('div',undefined,'table-scroll');
+  region.tabIndex = 0;
+  region.setAttribute('role','region');
+  region.setAttribute('aria-label',label+'比較表');
+  const table = element('table');
+  const heading = table.createTHead().insertRow();
+  for (const title of ['機構／地區','接種時程與條件','來源']) {
+    const cell = element('th',title);
+    cell.scope = 'col';
+    heading.append(cell);
+  }
+  const body = table.createTBody();
+  for (const [agency, message, refs] of rows) {
+    const row = body.insertRow();
+    const cell = element('th',agency);
+    cell.scope = 'row';
+    row.append(cell);
+    row.insertCell().textContent = message;
+    row.insertCell().append(detailLinks(refs));
+  }
+  region.append(table);
+  const base = element('p','其他常規成人疫苗如 Tdap／Td、HPV 或 A 型肝炎，仍依年齡、風險、暴露及免疫狀態評估。','hint');
+  base.append(' ',sourceLink('tdap'));
+  $('#guide-content').replaceChildren(region,base);
+}
+function renderResult(analysis, data) {
+  const view = $('#results');
+  view.replaceChildren();
+  const notices = [...analysis.notes];
+  if (data.asOf > POLICY.reviewed) notices.unshift('評估日晚於指引查核日。跨年度或接種前請核對疾管署當期方案。');
+  if (notices.length) {
+    const callout = element('aside',undefined,'clinical-note');
+    callout.setAttribute('aria-label','免疫抑制與接種時點');
+    callout.append(...notices.map(note => element('p',note)));
+    if (analysis.notes.length) callout.append(detailLinks(['ids','tx','acr','rzv','tsn']));
+    view.append(callout);
+  }
+  for (const item of analysis.items) {
+    const card = element('article',undefined,'result');
+    const line = element('div',undefined,'result-top');
+    line.append(element('h3',GUIDES[item.id][0]),element('span',item.label,'status '+item.tone));
+    const details = element('details');
+    details.append(element('summary','查看依據與來源'),detailLinks(item.sources));
+    card.append(line,element('p',item.message),element('p',item.detail,'meta'),details);
+    view.append(card);
+  }
+  const upcoming = analysis.items.flatMap(item => item.events).filter(([date]) => date >= data.asOf).sort(([a],[b]) => a.localeCompare(b));
+  if (upcoming.length) {
+    const block = element('section',undefined,'event-list');
+    block.append(element('h3','接下來的日期'));
+    const list = element('ul');
+    for (const [date,action] of upcoming) {
+      const row = element('li');
+      const time = element('time',displayDate(date));
+      time.dateTime = date;
+      row.append(time,action);
+      list.append(row);
+    }
+    block.append(list);
+    view.append(block);
+  }
+  $('#result-context').textContent = data.age+' 歲・'+STAGES[data.stage]+'・評估日 '+displayDate(data.asOf);
+  $('#result-message').hidden = true;
+  view.hidden = false;
+  $('#print-button').disabled = false;
+}
+function clearError() {
+  $('#error').hidden = true;
+  $('#error').textContent = '';
+}
+function invalidate() {
+  $('#results').hidden = true;
+  $('#results').replaceChildren();
+  $('#result-message').hidden = false;
+  $('#print-button').disabled = true;
+  $('#result-context').textContent = '依接種史、風險與間隔檢視六種疫苗。';
+  clearError();
+}
+function reset() {
+  form.reset();
+  fields.asOf.value = taipeiToday();
+  form.querySelectorAll('details').forEach(detail => { detail.open = false; });
+  syncFields();
+  invalidate();
+}
+function submitAssessment(focus = true) {
+  clearError();
+  if (!form.reportValidity()) return;
+  const data = readForm();
+  const error = validateData(data);
+  if (error) {
+    const [name,message] = error;
+    const control = fields[name];
+    const section = control.closest('details');
+    if (section) section.open = true;
+    $('#error').textContent = message;
+    $('#error').hidden = false;
+    control.focus();
+    return;
+  }
+  renderResult(evaluate(data),data);
+  if (focus) $('#result-heading').focus();
+}
+form.addEventListener('input',() => { syncFields(); invalidate(); });
+form.addEventListener('change',() => { syncFields(); invalidate(); });
+form.addEventListener('invalid',event => {
+  const section = event.target.closest('details');
+  if (section) section.open = true;
+},true);
+form.addEventListener('submit',event => { event.preventDefault(); submitAssessment(); });
+$('#reset-button').addEventListener('click',() => { reset(); fields.age.focus(); });
+$('#print-button').addEventListener('click',() => window.print());
+for (const button of document.querySelectorAll('[data-demo]')) {
+  button.addEventListener('click',() => {
+    reset();
+    for (const [name,value] of Object.entries(DEMOS[button.dataset.demo])) {
+      const input = fields[name];
+      if (input.type === 'checkbox') input.checked = value;
+      else input.value = value;
+    }
+    syncFields();
+    submitAssessment();
+  });
+}
+const tabs = [...document.querySelectorAll('[role=tab]')];
+function selectTab(active) {
+  for (const tab of tabs) {
+    const selected = tab === active;
+    tab.setAttribute('aria-selected',String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
+  }
+}
+for (const [index,tab] of tabs.entries()) {
+  tab.addEventListener('click',() => selectTab(tab));
+  tab.addEventListener('keydown',event => {
+    const targets = {ArrowRight:(index+1)%tabs.length,ArrowLeft:(index+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1};
+    if (!Object.hasOwn(targets,event.key)) return;
+    event.preventDefault();
+    const next = tabs[targets[event.key]];
+    selectTab(next);
+    next.focus();
+  });
+}
+for (const [key,[label]] of Object.entries(GUIDES)) {
+  const option = element('option',label);
+  option.value = key;
+  $('#guide-select').append(option);
+}
+for (const [key,[,description]] of Object.entries(SOURCES)) {
+  const row = element('li');
+  row.append(sourceLink(key),element('span',description));
+  $('#source-list').append(row);
+}
+$('#guide-select').addEventListener('change',renderGuides);
+renderGuides();
+reset();
+</script>
+</body>
+</html>
