@@ -14,6 +14,8 @@ button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.
 h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4.8vw,3.25rem);line-height:1.2;letter-spacing:.025em}h2{font-size:1.43rem;line-height:1.35}h3{font-size:1.07rem;line-height:1.45}.subtitle{margin-top:12px;color:#d7e8e9;letter-spacing:.02em}.version{border-left:1px solid #648087;padding-left:23px;min-width:165px;color:#d7e8e9;font-size:.88rem}.version strong{display:block;color:#fff;font-size:1rem;font-variant-numeric:tabular-nums}
 .nav-shell{background:#fff;border-bottom:1px solid var(--line)}.nav{display:flex;gap:28px;align-items:stretch;overflow-x:auto}.nav button{white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;padding:15px 0 12px;font-weight:700;color:var(--muted)}.nav button[aria-selected=true]{color:var(--teal);border-color:var(--teal)}
 main{padding-block:24px 40px}.demo{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:20px}.demo strong{font-size:.88rem;margin-right:4px}.secondary,.primary,.ghost{border-radius:8px;padding:8px 13px;border:1px solid var(--line);font-weight:700;font-size:.88rem;min-height:40px}.secondary{background:#fff;color:var(--ink)}.secondary:hover{border-color:#71a69b;background:#f4fbf8}.primary{background:var(--teal);color:white;border-color:var(--teal);padding-inline:17px}.primary:hover{background:#075b4d}.ghost{background:transparent;color:var(--muted);border-color:transparent}.ghost:hover{background:var(--bg)}
+.demo [aria-pressed=true]{color:var(--teal);background:var(--mint);border-color:var(--teal)}.case-summary{margin-top:14px;padding:11px 13px;border:1px solid #cbe5dc;border-radius:9px;background:#eef7f4;break-inside:avoid}.case-summary p{margin-top:5px;font-size:.9rem}.case-summary p:last-child{color:var(--muted)}
+.event-list .reminder-options{display:flex;gap:8px 13px;flex-wrap:wrap;align-items:end;margin-top:10px}.reminder-options select{min-height:40px}.reminder-row{margin-block:4px}.dose-history{color:var(--teal);font-weight:650}.event-list .reminder-row .status{margin-inline-start:6px}@media print{.reminder-options,.reminder-checkbox{display:none!important}}
 .layout{display:grid;grid-template-columns:minmax(330px,.87fr) minmax(0,1.37fr);gap:20px;align-items:start}.panel{border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);box-shadow:0 5px 16px #15343e07;min-width:0}.panel-head{padding:20px 21px 15px;border-bottom:1px solid var(--line)}.panel-head p,.hint{color:var(--muted);font-size:.875rem;margin-top:5px}.results-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.fields{padding:16px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 13px}.full{grid-column:1/-1}label{display:block;min-width:0;font-size:.875rem;font-weight:700}label span{display:block;margin-bottom:5px}input:not([type=checkbox]),select{width:100%;min-width:0;min-height:42px;padding:7px 9px;background:#fff;color:var(--ink);border:1px solid #aebfc1;border-radius:7px;font-size:.9rem}input[type=date]{padding-inline:8px}input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px;margin:3px 7px 0 0;flex-shrink:0}.check{display:flex;align-items:flex-start;font-weight:500}.check span{margin:0}.checks{display:grid;gap:7px}.group{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:750;min-height:44px;padding:11px 20px;font-size:.94rem}.group[open]>summary{background:#f5f9f8}.group .fields{padding-top:13px}.actions{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:16px 20px}.error{color:#8c3023;background:#fff1ed;padding:11px 15px;margin:0 20px 15px;border-radius:8px;font-size:.9rem}
 .empty{padding:29px 22px 25px}.empty p{color:var(--muted);margin-top:6px}.empty ul{list-style:none;padding:0;margin:19px 0 0;display:grid;gap:0}.empty li{padding:10px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;font-size:.92rem}.empty li span{color:var(--muted);text-align:right}.result-body{padding:0 20px 14px}.result{border-bottom:1px solid var(--line);padding:14px 0}.result:last-child{border-bottom:0}.result-top{display:flex;gap:8px 14px;flex-wrap:wrap;align-items:center;justify-content:space-between}.result p{margin-top:6px;font-size:.93rem;overflow-wrap:anywhere}.status{display:inline-block;border-radius:6px;padding:2px 8px;font-size:.82rem;font-weight:750;color:#3e545b;background:#eaf1f2}.status.ready{color:#065a4a;background:var(--mint)}.status.wait,.status.review{color:var(--warning);background:var(--warn-bg)}.meta{color:var(--muted);font-size:.85rem!important}.result details{margin-top:7px}.result details summary{padding:0;min-height:0;color:var(--teal);font-weight:650;font-size:.85rem}.result details p{margin-top:3px}.result a+a{margin-left:10px}.event-list{margin:14px 0 0;background:#eef7f4;border:1px solid #cbe5dc;border-radius:9px;padding:11px 13px}.event-list ul{padding-left:20px;margin:5px 0 0}.event-list li{font-size:.88rem}.event-list time{font-weight:750;font-variant-numeric:tabular-nums;margin-right:6px}.clinical-note{border-left:3px solid #b47927;background:#fcf5e9;margin:14px 0 0;padding:10px 12px;font-size:.9rem}.clinical-note p+p{margin-top:7px}
 .info{padding:21px 22px}.info p{margin-top:7px}.info>.hint{margin-bottom:13px}.table-scroll{overflow:auto;margin:14px 0 22px}.table-scroll:focus-visible{outline:3px solid #159c85}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--line);font-size:.92rem}thead th{background:var(--navy);color:white}tbody th{width:19%;background:#f2f8f7}td a,li a{font-size:.88rem}.source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;list-style:none;padding:0;margin:10px 0}.source-list li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.source-list a{font-weight:700}.source-list span{display:block;font-size:.88rem;color:var(--muted)}
@@ -36,7 +38,17 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 </div></div>
 <main id="main" class="wrap">
 <section id="assess" role="tabpanel" aria-labelledby="tab-assess">
-<div class="demo"><strong>載入示範個案</strong><button type="button" class="secondary" data-demo="pre">G4 未透析</button><button type="button" class="secondary" data-demo="hd">HD 抗體下降</button><button type="button" class="secondary" data-demo="pd">未滿 65 歲 PD</button><button type="button" class="secondary" data-demo="tx">腎移植後</button></div>
+<div class="demo" role="group" aria-labelledby="demo-label">
+<strong id="demo-label">載入示範病例</strong>
+<button type="button" class="secondary" data-demo="early" aria-pressed="false">G3a 初次評估</button>
+<button type="button" class="secondary" data-demo="pre" aria-pressed="false">G4 未透析</button>
+<button type="button" class="secondary" data-demo="pcv" aria-pressed="false">肺鏈公費追加</button>
+<button type="button" class="secondary" data-demo="hd" aria-pressed="false">HD 抗體下降</button>
+<button type="button" class="secondary" data-demo="pd" aria-pressed="false">未滿 65 歲 PD</button>
+<button type="button" class="secondary" data-demo="ritux" aria-pressed="false">Rituximab 治療</button>
+<button type="button" class="secondary" data-demo="waiting" aria-pressed="false">腎移植前</button>
+<button type="button" class="secondary" data-demo="tx" aria-pressed="false">腎移植後</button>
+</div>
 <div class="layout">
 <section class="panel" id="form-panel">
 <div class="panel-head"><h2>個案資料</h2><p>年齡為評估日的足歲。未知的接種史可保留待查。</p></div>
@@ -73,15 +85,20 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 <summary>流感、新冠、肺鏈、帶狀疱疹與 RSV 接種史</summary>
 <div class="fields">
 <label class="full"><span>流感｜115 年度接種</span><select name="flu"><option value="">未知</option><option value="no">本季尚未接種</option><option value="yes">本季已接種</option></select></label>
+<label class="full conditional" data-show="flu"><span>本季流感實際接種日期</span><input name="fluDate" type="date" min="2026-10-01"></label>
 <label class="full"><span>COVID-19｜本季接種</span><select name="covid"><option value="">未知</option><option value="never">從未接種任何 COVID-19 疫苗</option><option value="prior">以前接種過，本季 0 劑</option><option value="one">本季已接種 1 劑</option><option value="two">本季已接種 2 劑</option></select></label>
 <label class="full conditional" data-show="covid"><span id="covid-date-label">最近一劑 COVID-19 日期</span><input name="covidDate" type="date" min="2020-12-01"></label>
+<label class="full conditional" data-show="covid-two"><span>本季第 2 劑 COVID-19 實際接種日期</span><input name="covidSecond" type="date" min="2026-10-01"></label>
 <label class="full"><span>肺炎鏈球菌｜接種史</span><select name="pcv"><option value="">未知</option><option value="never">從未接種</option><option value="conj">僅接種 PCV13／15</option><option value="ppv">僅接種 PPV23</option><option value="dual">已接種 PCV13／15 ＋ PPV23</option><option value="new">已接種 PCV20／21</option><option value="other">其他／多劑，需查紀錄</option></select></label>
 <label class="full conditional" data-show="pcv"><span>最近一劑肺鏈日期</span><input name="pcvDate" type="date" min="1990-01-01"></label>
+<label class="full conditional" data-show="dual"><span>兩劑中較早的肺鏈接種日期</span><input name="pcvEarlier" type="date" min="1990-01-01"></label>
 <label class="check full conditional" data-show="dual"><input type="checkbox" name="dualBefore65"><span>已確認在 65 歲前符合公費 IPD 高風險定義，且當時已完成兩種類疫苗</span></label>
 <label><span>帶狀疱疹｜RZV 劑數</span><select name="rzv"><option value="">未知</option><option value="0">0 劑</option><option value="1">1 劑</option><option value="2">2 劑</option></select></label>
 <label><span>RSV｜接種史</span><select name="rsv"><option value="">未知</option><option value="no">尚未接種</option><option value="yes">已接種 1 劑</option></select></label>
+<label class="full conditional" data-show="rsv"><span>RSV 實際接種日期</span><input name="rsvDate" type="date" min="2023-01-01"></label>
 <label class="full conditional" data-show="rzv"><span>RZV 第 1 劑日期</span><input name="rzvDate" type="date" min="2017-01-01"></label>
-<label class="check full conditional" data-show="rzv"><input type="checkbox" name="fastRzv"><span>醫師已評估採用免疫抑制族群縮短時程（1–2 個月）</span></label>
+<label class="full conditional" data-show="rzv-two"><span>RZV 第 2 劑實際接種日期</span><input name="rzvSecond" type="date" min="2017-01-01"></label>
+<label class="check full conditional" data-show="rzv-one"><input type="checkbox" name="fastRzv"><span>醫師已評估採用免疫抑制族群縮短時程（1–2 個月）</span></label>
 </div>
 </details>
 <details class="group" id="hbv">
@@ -92,8 +109,18 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 <label><span>Anti-HBs（mIU/mL）</span><input name="hbs" type="number" min="0" step="any" inputmode="decimal" placeholder="未檢驗可空白"></label>
 <label><span>Anti-HBs 檢驗日期</span><input name="hbsDate" type="date" min="1990-01-01"></label>
 <label class="full"><span>B 肝接種與反應紀錄</span><select name="hep"><option value="">未知</option><option value="none">未接種</option><option value="partial">接種中／尚未完成</option><option value="first">完成第一輪，未有達標紀錄</option><option value="responder">曾完整接種且確認達標</option><option value="second">已完成兩輪，末劑後仍待確認反應</option></select></label>
+<label class="full conditional" data-show="hep-partial"><span>接種中最近一劑實際日期</span><input name="hepLatest" type="date" min="1990-01-01"></label>
 <label class="full conditional" data-show="hep"><span>最近一次完整療程的末劑日期</span><input name="hepDate" type="date" min="1990-01-01"></label>
+<label class="full conditional" data-show="hep-booster"><span>B 肝最近追加劑實際日期</span><input name="hepBoosterDate" type="date" min="1990-01-01"></label>
 <label class="full"><span>院內可用 B 肝疫苗</span><select name="hepBrand"><option value="engerix">Engerix-B</option><option value="recombivax">Recombivax HB／H-B-VAX II</option><option value="other">其他／未確認</option></select></label>
+</div>
+</details>
+<details class="group">
+<summary>自訂追蹤日期</summary>
+<div class="fields">
+<label><span>追蹤項目</span><select name="followType"><option value="">未安排</option><option value="flu">流感</option><option value="covid">COVID-19</option><option value="pcv">肺炎鏈球菌</option><option value="hep">B 型肝炎接種</option><option value="antiHbs">B 型肝炎抗體檢驗</option><option value="rzv">帶狀疱疹</option><option value="rsv">RSV</option></select></label>
+<label><span>追蹤或預約日期</span><input name="followDate" type="date" min="2020-01-01" max="2100-12-31"></label>
+<p class="hint full">可記錄團隊確認的接種或抗體檢驗日期。評估結果可下載行事曆提醒。</p>
 </div>
 </details>
 <div class="actions"><button type="submit" class="primary">產生評估</button><button type="button" id="reset-button" class="ghost">清除資料</button></div>
@@ -116,7 +143,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 </div></section>
 <section id="sources" role="tabpanel" aria-labelledby="tab-sources" hidden><div class="panel info"><h2>參考來源</h2><p class="hint">連結可開啟官方接種方案、醫學會指引及產品仿單。</p><ul class="source-list" id="source-list"></ul></div></section>
 </main>
-<footer class="wrap"><p>臨床輔助工具。實際接種依接種紀錄、禁忌、產品仿單和當日公費公告確認。</p><p>個案資料只在此頁的暫存狀態使用，重新載入即清除。</p></footer>
+<footer class="wrap"><p>臨床輔助工具。實際接種依接種紀錄、禁忌、產品仿單和當日公費公告確認。</p><p>輸入資料只在此頁暫存，重新載入即清除。下載的行事曆檔案只含勾選的追蹤項目和日期。</p></footer>
 <script>
 'use strict';
 
@@ -188,10 +215,24 @@ const GUIDES = {
 const POLICY = { fluStart: '2026-10-01', pcvStart: '2026-08-10', reviewed: '2026-12-07' };
 const STAGES = {g1:'CKD G1–G2',g3a:'CKD G3a',g3b:'CKD G3b',g4:'CKD G4',g5:'CKD G5 未透析',hd:'血液透析',pd:'腹膜透析',waiting:'腎移植候選者',tx:'腎移植後'};
 const DEMOS = {
+  early:{age:38,asOf:POLICY.reviewed,stage:'g3a',immune:'no',ipd:'no',flu:'no',covid:'prior',covidDate:'2026-09-20',pcv:'never',rzv:'0',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:0,hbsDate:'2026-11-30',hep:'none',hepBrand:'engerix'},
   pre:{age:58,asOf:POLICY.reviewed,stage:'g4',dialysisPlanned:true,immune:'no',ipd:'no',flu:'no',covid:'prior',covidDate:'2026-08-27',pcv:'never',rzv:'1',rzvDate:'2026-11-07',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:0,hep:'none',hepBrand:'engerix'},
-  hd:{age:70,asOf:POLICY.reviewed,stage:'hd',immune:'no',ipd:'no',flu:'yes',covid:'one',covidDate:'2026-10-07',pcv:'conj',pcvDate:'2026-10-12',rzv:'2',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:6,hbsDate:'2026-11-25',hep:'responder'},
+  pcv:{age:66,asOf:POLICY.reviewed,stage:'g5',immune:'no',ipd:'yes',flu:'yes',fluDate:'2026-10-12',covid:'one',covidDate:'2026-10-01',pcv:'dual',pcvEarlier:'2021-03-01',pcvDate:'2021-12-07',dualBefore65:true,rzv:'2',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:80,hbsDate:'2026-11-30',hep:'responder'},
+  hd:{age:70,asOf:POLICY.reviewed,stage:'hd',immune:'no',ipd:'no',flu:'yes',fluDate:'2026-10-07',covid:'one',covidDate:'2026-10-07',pcv:'conj',pcvDate:'2026-10-12',rzv:'2',rzvDate:'2025-04-10',rzvSecond:'2025-06-10',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:6,hbsDate:'2026-11-25',hep:'responder'},
   pd:{age:46,asOf:POLICY.reviewed,stage:'pd',immune:'no',ipd:'no',flu:'no',covid:'never',pcv:'never',rzv:'0',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:2,hbsDate:'2026-12-01',hep:'first',hepDate:'2026-10-20',hepBrand:'engerix'},
+  ritux:{age:47,asOf:POLICY.reviewed,stage:'g3b',nephrotic:true,immune:'yes',ritux:'2026-06-12',nextRitux:'2027-01-12',flu:'no',covid:'prior',covidDate:'2026-09-20',pcv:'never',rzv:'0',rsv:'no',hbsag:'negative',antihbc:'positive',hbs:0,hbsDate:'2026-12-01'},
+  waiting:{age:51,asOf:POLICY.reviewed,stage:'hd',candidate:true,immune:'no',ipd:'no',flu:'yes',fluDate:'2026-10-04',covid:'one',covidDate:'2026-10-04',pcv:'never',rzv:'1',rzvDate:'2026-05-07',rsv:'no',hbsag:'negative',antihbc:'negative',hbs:3,hbsDate:'2026-12-01',hep:'second',hepDate:'2026-10-20',hepBrand:'engerix',followType:'rzv',followDate:'2026-12-17'},
   tx:{age:53,asOf:POLICY.reviewed,stage:'tx',txDate:'2026-09-15',immune:'yes',flu:'no',covid:'prior',covidDate:'2026-05-08',pcv:'never',rzv:'0',rsv:'no',hbsag:'negative',antihbc:'positive',hbs:72,hbsDate:'2026-10-15',hep:''}
+};
+const DEMO_NOTES = {
+  early:['38 歲，CKD G3a，未透析，腎病以外無已知免疫低下或指定 IPD 高風險條件。B 型肝炎三項血清學顯示易感，確認未接種過。','比較非透析成人 B 肝接種方案、肺鏈公費條件與本季新冠首劑間隔。'],
+  pre:['58 歲，CKD G4，已在規劃透析。B 肝尚無免疫，RZV 已接種一劑。','檢視透析前 B 肝時程與 RZV 第二劑窗口。'],
+  pcv:['66 歲，CKD G5，未透析。有脾功能缺損，在 65 歲前以 IPD 高風險身分完成 PCV13 加 PPV23，末劑為 2021/12/07。','核對滿 65 歲及前劑滿 5 年的公費追加條件。'],
+  hd:['70 歲，血液透析。B 肝疫苗曾有抗體反應，近期 anti-HBs 為 6 mIU/mL，肺鏈僅打過結合型疫苗。','區分抗體下降後追加、肺鏈 8 週間隔與本季新冠第二劑。'],
+  pd:['46 歲，腹膜透析。B 肝第一輪完整療程後按時檢測，anti-HBs 為 2 mIU/mL，從未接種肺鏈疫苗。','區分 B 肝第一輪無反應與透析患者的肺鏈公費資格。'],
+  ritux:['47 歲，CKD G3b 合併腎病症候群，接受 rituximab。上次投藥 2026/06/12，下次預定 2027/01/12。HBsAg 陰性，total anti-HBc 陽性。','比對流感與其他疫苗的安排時點，辨識需另評估 HBV 再活化的情況。'],
+  waiting:['51 歲，血液透析，正在等候腎移植。完成兩輪 B 肝疫苗後按時複驗，anti-HBs 為 3 mIU/mL。RZV 第一劑已超過 6 個月。','盤點移植前疫苗、B 肝兩輪未達標與延遲的 RZV 第二劑。'],
+  tx:['53 歲，2026/09/15 接受腎移植，目前仍在術後早期，流感、肺鏈和 RZV 待評估。','比較各疫苗與移植手術的間隔，並核對 HBV 血清學。']
 };
 
 const parseDay = value => new Date(value + 'T00:00:00Z');
@@ -307,10 +348,24 @@ function evaluateHep(d) {
   const monitoring = '末劑後 1–2 個月驗 anti-HBs，≥10 mIU/mL 為達標。';
   if (d.hbsag === 'positive') return result('hep','review','HBsAg 陽性','依感染狀態與透析院感流程處理。','安排 HBV 臨床評估。',refs);
   if (d.antihbc === 'positive') return result('hep','review','anti-HBc 陽性','判讀既往感染或其他血清學型態。','合併免疫抑制或移植時，另評估 HBV 再活化、監測及抗病毒預防。',refs);
-  if (d.hbsag !== 'negative' || d.antihbc !== 'negative' || d.hbs === '') {
+  if (d.hbsag !== 'negative' || d.antihbc !== 'negative') {
     return result('hep','review','血清學待查','補齊 HBsAg、total anti-HBc 與定量 anti-HBs。','若已完成接種，依適應症於末劑後 1–2 個月測抗體。',refs);
   }
+  if (d.hbs === '') {
+    if (d.hepDate && ['first','second','responder'].includes(d.hep)) {
+      const start = addMonths(d.hepDate,1);
+      const end = addMonths(d.hepDate,2);
+      return result('hep','review','抗體結果待追蹤','末劑後採檢窗口 '+displayDate(start)+' 至 '+displayDate(end)+'。',monitoring,refs,
+        [[start,'B 肝 anti-HBs 採檢窗口起日',end]]);
+    }
+    return result('hep','review','血清學待查','補齊定量 anti-HBs。',monitoring,refs);
+  }
   const titre = Number(d.hbs);
+  if (d.hep === 'responder' && d.hepBoosterDate && (!d.hbsDate || (titre < 10 && d.hbsDate <= d.hepBoosterDate))) {
+    const annual = d.dialysis ? addMonths(d.hbsDate || d.hepBoosterDate,12) : '';
+    return result('hep','review','已記錄追加劑','先核對追加後的抗體追蹤紀錄。','血液透析通常按年追蹤 anti-HBs。腹膜透析或移植後由照護團隊安排。',
+      refs,annual ? [[annual,'B 肝 anti-HBs 年度追蹤參考日',annual]] : []);
+  }
   if (titre >= 10) {
     const annual = d.dialysis || d.transplant;
     const date = annual && d.hbsDate ? addMonths(d.hbsDate,12) : '';
@@ -318,7 +373,7 @@ function evaluateHep(d) {
     return result('hep',overdue ? 'review' : 'done',overdue ? '抗體追蹤已到期' : '目前抗體達標',
       'Anti-HBs '+titre+' mIU/mL。'+(date ? ' 最近檢驗日起一年 '+displayDate(date)+'。' : ''),
       annual ? '透析個案宜每年追蹤。移植後依移植團隊時程，必要時較早檢測。' : '按後續進展、暴露風險與免疫抑制狀態再評估。',
-      refs,date ? [[date,'B 肝 anti-HBs 年度追蹤參考日']] : []);
+      refs,date ? [[date,'B 肝 anti-HBs 年度追蹤參考日',date]] : []);
   }
   if (d.hep === 'responder') {
     if (d.dialysis || d.transplant || d.dialysisPlanned) return result('hep','ready','評估追加 1 劑','曾達標，現 anti-HBs '+titre+' mIU/mL。可依高風險照護方案追加 1 劑。','HD 常規按年追蹤，PD 或移植患者依臨床方案追蹤。確認抗體檢驗採樣與日期。',refs);
@@ -331,7 +386,7 @@ function evaluateHep(d) {
     const inWindow = d.hbsDate && d.hbsDate >= begin && d.hbsDate <= end;
     const window = displayDate(begin)+' 至 '+displayDate(end);
     if (!inWindow) return result('hep','review','需確認正確採檢時點','末劑後標準採檢區間 '+window+'。','現有低抗體缺採檢日期或不在標準區間。核對紀錄與臨床狀況後決定複驗及補打。',refs,
-      [[begin,'B 肝末劑後 1–2 個月採檢窗口起日']]);
+      [[begin,'B 肝抗體採檢紀錄待核對',end]]);
     if (d.hep === 'second') return result('hep','review','兩輪後仍未達標','核對兩輪療程與血清學，評估為疫苗低反應／無反應者。','按透析院感及暴露後處置流程規劃。',refs);
     return result('hep','ready','可安排第二輪','首輪完整療程後按時驗得 anti-HBs <10 mIU/mL。',schedule+' '+monitoring,refs);
   }
@@ -352,7 +407,7 @@ function evaluateRzv(d) {
   return result('rzv',d.asOf < start ? 'wait' : 'ready',d.asOf < start ? '未到接種窗口' : overdue ? '可儘早補第 2 劑' : '已到接種窗口',
     '第 2 劑建議窗口 '+displayDate(start)+' 至 '+displayDate(end)+'。',
     (early ? '依已確認的免疫抑制縮短時程。' : '採一般 2–6 個月時程。')+' 超過窗口可補第 2 劑，無須重啟。',
-    refs,[[start,'RZV 第 2 劑參考窗口起日']]);
+    refs,[[start,'RZV 第 2 劑參考窗口起日',end]]);
 }
 
 function evaluateRsv(d) {
@@ -392,9 +447,69 @@ function evaluate(data) {
   };
 }
 
+function doseHistory(data) {
+  const records = {
+    flu:[['本季接種',data.fluDate]],
+    covid:[[data.covid === 'prior' ? '既往最近一劑' : '本季第 1 劑',data.covidDate],['本季第 2 劑',data.covidSecond]],
+    pcv:[['較早一劑',data.pcvEarlier],['最近一劑',data.pcvDate]],
+    hep:[['完整療程末劑',data.hepDate],['接種中最近一劑',data.hepLatest],['追加劑',data.hepBoosterDate]],
+    rzv:[['第 1 劑',data.rzvDate],['第 2 劑',data.rzvSecond]],
+    rsv:[['已接種',data.rsvDate]]
+  };
+  return Object.fromEntries(Object.entries(records).map(([id,doses]) => [id,doses.filter(([,date]) => date)]));
+}
+function getReminders(analysis,data) {
+  const reminders = analysis.items.flatMap(item => item.events.map(([date,label,end]) => {
+    const overdue = end && end < data.asOf;
+    const status = overdue ? '已過建議窗口' : date < data.asOf ? '已到參考時點' : date === data.asOf ? '評估日到期' : '即將到期';
+    const calendarDate = date < data.asOf && end && end >= data.asOf ? end : date;
+    const calendarLabel = calendarDate !== date ? (item.id === 'hep' ? 'B 肝抗體採檢窗口截止' : 'RZV 第 2 劑參考窗口截止') : label;
+    return {id:item.id,date,label,end,status,overdue,calendarDate,calendarLabel};
+  }));
+  if (data.followType && data.followDate) {
+    const name = data.followType === 'antiHbs' ? 'B 型肝炎抗體檢驗' : GUIDES[data.followType][0];
+    const sameItem = data.followType === 'antiHbs' ? 'hep' : data.followType;
+    const beforeWindow = reminders.some(entry => entry.id === sameItem && entry.date > data.followDate);
+    const overdue = data.followDate < data.asOf;
+    reminders.push({id:data.followType,date:data.followDate,label:name+' 自訂追蹤',
+      status:overdue ? '追蹤日已過' : beforeWindow ? '早於參考時點，請核對' : '自訂日期',overdue,beforeWindow});
+  }
+  return reminders.sort((a,b) => a.date.localeCompare(b.date));
+}
+function calendarContent(reminders,leadDays,stamp = new Date(),createId = () => crypto.randomUUID()) {
+  const escape = value => value.replaceAll('\\','\\\\').replaceAll('\n','\\n').replaceAll(',','\\,').replaceAll(';','\\;');
+  const now = stamp.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//CKD Vaccine Navigator//Reminders//ZH-TW','CALSCALE:GREGORIAN'];
+  for (const entry of reminders) {
+    const title = escape(entry.calendarLabel || entry.label);
+    lines.push('BEGIN:VEVENT','UID:'+createId()+'@ckd-vaccine-navigator','DTSTAMP:'+now,
+      'DTSTART:'+(entry.calendarDate || entry.date).replaceAll('-','')+'T010000Z','SUMMARY:'+title,
+      'DESCRIPTION:疫苗或抗體追蹤參考，時段可自行調整。','BEGIN:VALARM',
+      'TRIGGER:'+(leadDays ? '-P'+leadDays+'D' : 'PT0M'),'ACTION:DISPLAY','DESCRIPTION:'+title,
+      'END:VALARM','END:VEVENT');
+  }
+  lines.push('END:VCALENDAR');
+  const utf8 = new TextEncoder();
+  return lines.map(line => {
+    let folded = '';
+    let bytes = 0;
+    for (const char of line) {
+      const size = utf8.encode(char).length;
+      if (bytes + size > 75) {
+        folded += '\r\n ';
+        bytes = 1;
+      }
+      folded += char;
+      bytes += size;
+    }
+    return folded;
+  }).join('\r\n')+'\r\n';
+}
+
 const $ = selector => document.querySelector(selector);
 const form = $('#patient-form');
 const fields = form.elements;
+const demoButtons = [...document.querySelectorAll('[data-demo]')];
 const toggle = (name, shown) => {
   document.querySelectorAll('[data-show="'+name+'"]').forEach(wrapper => {
     wrapper.hidden = !shown;
@@ -406,12 +521,19 @@ function syncFields() {
   $('#plan-wrap').hidden = dialysis;
   fields.dialysisPlanned.disabled = dialysis;
   toggle('tx',fields.stage.value === 'tx');
-  toggle('pcv',['conj','ppv','dual'].includes(fields.pcv.value));
+  toggle('flu',fields.flu.value === 'yes');
+  toggle('pcv',['conj','ppv','dual','new','other'].includes(fields.pcv.value));
   toggle('dual',fields.pcv.value === 'dual');
-  toggle('covid',['prior','one'].includes(fields.covid.value));
-  toggle('rzv',fields.rzv.value === '1');
+  toggle('covid',['prior','one','two'].includes(fields.covid.value));
+  toggle('covid-two',fields.covid.value === 'two');
+  toggle('rzv',['1','2'].includes(fields.rzv.value));
+  toggle('rzv-one',fields.rzv.value === '1');
+  toggle('rzv-two',fields.rzv.value === '2');
+  toggle('rsv',fields.rsv.value === 'yes');
   toggle('hep',['first','second','responder'].includes(fields.hep.value));
-  $('#covid-date-label').textContent = fields.covid.value === 'one' ? '本季第 1 劑 COVID-19 日期' : '最近一劑 COVID-19 日期';
+  toggle('hep-partial',fields.hep.value === 'partial');
+  toggle('hep-booster',fields.hep.value === 'responder');
+  $('#covid-date-label').textContent = fields.covid.value === 'prior' ? '既往最近一劑 COVID-19 日期' : '本季第 1 劑 COVID-19 日期';
 }
 function readForm() {
   const data = {};
@@ -421,11 +543,23 @@ function readForm() {
   return data;
 }
 function validateData(d) {
-  const past = {pcvDate:'肺鏈接種',rzvDate:'RZV 接種',covidDate:'COVID-19 接種',hbsDate:'anti-HBs 檢驗',hepDate:'B 肝末劑',txDate:'移植',ritux:'前次 rituximab'};
+  const past = {fluDate:'流感接種',pcvEarlier:'較早肺鏈接種',pcvDate:'肺鏈接種',rzvDate:'RZV 第 1 劑',rzvSecond:'RZV 第 2 劑',covidDate:'COVID-19 接種',covidSecond:'COVID-19 第 2 劑',rsvDate:'RSV 接種',hbsDate:'anti-HBs 檢驗',hepDate:'B 肝末劑',hepLatest:'B 肝最近一劑',hepBoosterDate:'B 肝追加劑',txDate:'移植',ritux:'前次 rituximab'};
   for (const [key, name] of Object.entries(past)) {
     if (d[key] && d[key] > d.asOf) return [key,name+'日期不能晚於評估日。'];
   }
-  if (d.covid === 'one' && d.covidDate && d.covidDate < POLICY.fluStart) return ['covidDate','本季首劑日期不可早於 2026/10/01。請核對疫苗紀錄。'];
+  if (['one','two'].includes(d.covid) && d.covidDate && d.covidDate < POLICY.fluStart) return ['covidDate','本季首劑日期不可早於 2026/10/01。請核對疫苗紀錄。'];
+  const sequences = [
+    ['covidDate','covidSecond','COVID-19 第 2 劑'],
+    ['rzvDate','rzvSecond','RZV 第 2 劑'],
+    ['pcvEarlier','pcvDate','最近一劑肺鏈疫苗'],
+    ['hepDate','hepBoosterDate','B 肝追加劑']
+  ];
+  for (const [earlier,later,name] of sequences) {
+    if (d[earlier] && d[later] && d[earlier] >= d[later]) return [later,name+'日期應晚於前劑。'];
+  }
+  if (Boolean(d.followType) !== Boolean(d.followDate)) {
+    return [d.followType ? 'followDate' : 'followType','自訂追蹤需同時選擇項目與日期。'];
+  }
   if (d.nextRitux && d.nextRitux < d.asOf) return ['nextRitux','預定下次 rituximab 日期不能早於評估日。'];
   return null;
 }
@@ -447,6 +581,60 @@ function detailLinks(keys) {
   const links = element('p',undefined,'meta');
   links.append(...keys.map(sourceLink));
   return links;
+}
+function renderReminders(reminders,asOf) {
+  const block = element('section',undefined,'event-list');
+  block.append(element('h3','追蹤提醒'));
+  if (!reminders.length) {
+    block.append(element('p','目前沒有可換算的追蹤日期。若團隊已排定日期，可填寫「自訂追蹤日期」。','hint'));
+    return block;
+  }
+  block.append(element('p','參考時點供排程查核。已過的日期可另填自訂追蹤。','hint'));
+  const list = element('ul');
+  const options = element('div',undefined,'reminder-options');
+  const leadLabel = element('label');
+  leadLabel.append(element('span','行事曆通知時間'));
+  const lead = element('select');
+  for (const [value,label] of [[0,'當天'],[1,'提前 1 天'],[7,'提前 7 天'],[14,'提前 14 天']]) {
+    const option = element('option',label);
+    option.value = value;
+    lead.append(option);
+  }
+  lead.value = '7';
+  leadLabel.append(lead);
+  const download = element('button','下載行事曆提醒 (.ics)','secondary');
+  download.type = 'button';
+  const selections = reminders.map(entry => {
+    const row = element('li',undefined,'reminder-row');
+    const time = element('time',displayDate(entry.date));
+    time.dateTime = entry.date;
+    const checkbox = element('input',undefined,'reminder-checkbox');
+    checkbox.type = 'checkbox';
+    checkbox.checked = (entry.calendarDate || entry.date) >= asOf && !entry.overdue && !entry.beforeWindow;
+    checkbox.setAttribute('aria-label','匯出 '+entry.label+'，'+displayDate(entry.date));
+    const label = entry.end && entry.end !== entry.date ? entry.label+'（窗口至 '+displayDate(entry.end)+'）' : entry.label;
+    row.append(checkbox,time,label,element('span',entry.status,'status '+(entry.overdue ? 'wait' : '')));
+    list.append(row);
+    return {entry,checkbox};
+  });
+  const updateDownload = () => { download.disabled = !selections.some(({checkbox}) => checkbox.checked); };
+  list.addEventListener('change',updateDownload);
+  updateDownload();
+  download.addEventListener('click',() => {
+    const selected = selections.filter(({checkbox}) => checkbox.checked).map(({entry}) => entry);
+    const file = new Blob([calendarContent(selected,Number(lead.value))],{type:'text/calendar;charset=utf-8'});
+    const url = URL.createObjectURL(file);
+    const link = element('a');
+    link.href = url;
+    link.download = 'CKD_Vaccine_Reminders.ics';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url),1000);
+  });
+  options.append(leadLabel,download,element('p','匯入行事曆後，事件預設為台灣時間上午 9 點。通知依行事曆設定。','hint'));
+  block.append(list,options);
+  return block;
 }
 function renderGuides() {
   const [label, rows] = GUIDES[$('#guide-select').value];
@@ -475,9 +663,16 @@ function renderGuides() {
   base.append(' ',sourceLink('tdap'));
   $('#guide-content').replaceChildren(region,base);
 }
-function renderResult(analysis, data) {
+function renderResult(analysis, data, demoButton) {
   const view = $('#results');
   view.replaceChildren();
+  if (demoButton) {
+    const [history, focus] = DEMO_NOTES[demoButton.dataset.demo];
+    const summary = element('section',undefined,'case-summary');
+    summary.append(element('h3','示範病例｜'+demoButton.textContent),element('p',history),element('p','判讀重點｜'+focus));
+    view.append(summary);
+    demoButton.setAttribute('aria-pressed','true');
+  }
   const notices = [...analysis.notes];
   if (data.asOf > POLICY.reviewed) notices.unshift('評估日晚於指引查核日。跨年度或接種前請核對疾管署當期方案。');
   if (notices.length) {
@@ -487,30 +682,22 @@ function renderResult(analysis, data) {
     if (analysis.notes.length) callout.append(detailLinks(['ids','tx','acr','rzv','tsn']));
     view.append(callout);
   }
+  const history = doseHistory(data);
   for (const item of analysis.items) {
     const card = element('article',undefined,'result');
     const line = element('div',undefined,'result-top');
     line.append(element('h3',GUIDES[item.id][0]),element('span',item.label,'status '+item.tone));
     const details = element('details');
     details.append(element('summary','查看依據與來源'),detailLinks(item.sources));
-    card.append(line,element('p',item.message),element('p',item.detail,'meta'),details);
+    card.append(line,element('p',item.message));
+    if (history[item.id].length) {
+      const recorded = history[item.id].map(([label,date]) => label+' '+displayDate(date)).join('・');
+      card.append(element('p','實際紀錄｜'+recorded,'dose-history'));
+    }
+    card.append(element('p',item.detail,'meta'),details);
     view.append(card);
   }
-  const upcoming = analysis.items.flatMap(item => item.events).filter(([date]) => date >= data.asOf).sort(([a],[b]) => a.localeCompare(b));
-  if (upcoming.length) {
-    const block = element('section',undefined,'event-list');
-    block.append(element('h3','接下來的日期'));
-    const list = element('ul');
-    for (const [date,action] of upcoming) {
-      const row = element('li');
-      const time = element('time',displayDate(date));
-      time.dateTime = date;
-      row.append(time,action);
-      list.append(row);
-    }
-    block.append(list);
-    view.append(block);
-  }
+  view.append(renderReminders(getReminders(analysis,data),data.asOf));
   $('#result-context').textContent = data.age+' 歲・'+STAGES[data.stage]+'・評估日 '+displayDate(data.asOf);
   $('#result-message').hidden = true;
   view.hidden = false;
@@ -521,6 +708,7 @@ function clearError() {
   $('#error').textContent = '';
 }
 function invalidate() {
+  for (const button of demoButtons) button.setAttribute('aria-pressed','false');
   $('#results').hidden = true;
   $('#results').replaceChildren();
   $('#result-message').hidden = false;
@@ -535,7 +723,7 @@ function reset() {
   syncFields();
   invalidate();
 }
-function submitAssessment(focus = true) {
+function submitAssessment(demoButton) {
   clearError();
   if (!form.reportValidity()) return;
   const data = readForm();
@@ -550,8 +738,11 @@ function submitAssessment(focus = true) {
     control.focus();
     return;
   }
-  renderResult(evaluate(data),data);
-  if (focus) $('#result-heading').focus();
+  if (!demoButton) {
+    for (const button of demoButtons) button.setAttribute('aria-pressed','false');
+  }
+  renderResult(evaluate(data),data,demoButton);
+  $('#result-heading').focus();
 }
 form.addEventListener('input',() => { syncFields(); invalidate(); });
 form.addEventListener('change',() => { syncFields(); invalidate(); });
@@ -562,7 +753,7 @@ form.addEventListener('invalid',event => {
 form.addEventListener('submit',event => { event.preventDefault(); submitAssessment(); });
 $('#reset-button').addEventListener('click',() => { reset(); fields.age.focus(); });
 $('#print-button').addEventListener('click',() => window.print());
-for (const button of document.querySelectorAll('[data-demo]')) {
+for (const button of demoButtons) {
   button.addEventListener('click',() => {
     reset();
     for (const [name,value] of Object.entries(DEMOS[button.dataset.demo])) {
@@ -571,7 +762,7 @@ for (const button of document.querySelectorAll('[data-demo]')) {
       else input.value = value;
     }
     syncFields();
-    submitAssessment();
+    submitAssessment(button);
   });
 }
 const tabs = [...document.querySelectorAll('[role=tab]')];
