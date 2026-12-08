@@ -30,13 +30,91 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 @media(max-width:830px){.layout{grid-template-columns:minmax(0,1fr)}.wrap{padding-inline:19px}.hero .wrap{min-height:156px;padding-block:24px}.nav{gap:22px}.panel-head{padding-inline:17px}.result-body,.fields{padding-inline:17px}}
 @media(max-width:530px){.wrap{padding-inline:14px}.hero .wrap{display:block}.version{border:0;padding:0;margin-top:14px}.version strong{display:inline;margin-left:6px}.subtitle{font-size:.92rem;margin-top:9px}.demo{gap:6px}.demo strong{flex-basis:100%}.secondary,.ghost{padding-inline:9px}.results-head{flex-wrap:wrap}.info{padding-inline:15px}.source-list{grid-template-columns:1fr}.nav button{font-size:.9rem}.nav{gap:18px}.actions,.group summary{padding-inline:16px}}
 @media print{body{background:#fff;color:#000;font-size:10pt}.hero{background:white;color:black;border-bottom:1px solid #555}.hero .wrap{min-height:0;padding-block:8px}.hero h1{font-size:19pt}.hero p,.version,.version strong{color:black}.hero .version{border:none}.wrap{max-width:none;padding-inline:0}.nav-shell,.demo,#form-panel,#print-button,.skip,footer{display:none!important}main{padding:9px}.layout{display:block}.panel{box-shadow:none;border:0}.panel-head,.result-body{padding-inline:0}.result{break-inside:avoid}.status{border:1px solid #aaa}.result details{display:none}.event-list,.clinical-note{break-inside:avoid}}
+/* Visual hierarchy only: the clinical assessment rules are unchanged. */
+:root{--navy:#142842;--deep:#10223b;--ink:#172941;--muted:#495e74;--teal:#0b6e64;--mint:#def3ea;--line:#d9e3ef;--bg:#f2f6fb;--warning:#765015;--warn-bg:#fff2d7}
+.hero .wrap{min-height:140px;padding-block:23px}
+.hero{border-bottom:4px solid #70c8b5;background:linear-gradient(120deg,#142842,#173851)}
+.hero .subtitle{margin-top:7px}
+.version small{display:block;margin-top:3px;font-size:.78rem}
+.nav button,.demo button,.actions button,.results-head button{min-height:44px}
+.demo{padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:15px}
+.demo strong{color:#324b68}
+.demo button{background:#f7faff}
+.layout{grid-template-columns:minmax(300px,.88fr) minmax(0,1.67fr);gap:19px}
+.panel-head{padding-top:17px}
+#report-panel>.panel-head{background:#eaf1fa;border-radius:var(--radius) var(--radius) 0 0}
+.eyebrow{display:block;color:#355778;letter-spacing:.05em;font-size:.78rem;font-weight:750;margin-bottom:4px}
+fieldset.fields{margin:0;border:0;min-inline-size:0}
+.group summary{color:#203e5d}.group[open]>summary{background:#edf4fc}
+.result-guide{margin:0;color:var(--muted);font-size:.85rem}
+.result-strip{padding:12px 0 5px}
+.result-strip h3,.detail-section h3.section-title{font-size:1.17rem}
+.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:8px 0}
+.metric-grid li{min-width:0;border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:8px;padding:7px 9px;background:var(--tint);color:var(--ink)}
+.metric-grid li strong{display:block;color:var(--accent);font-size:1.45rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.metric-grid li span{display:block;font-size:.83rem;font-weight:750;margin-top:4px}
+.tone-ready{--accent:#0b6758;--tint:#e6f6ee}.tone-review{--accent:#805411;--tint:#fff2d7}.tone-wait{--accent:#315f98;--tint:#edf4ff}.tone-done{--accent:#4e5f72;--tint:#f0f3f7}
+.report-links{display:flex;gap:4px 15px;flex-wrap:wrap;margin-top:6px}
+.report-links a{display:inline-flex;min-height:44px;align-items:center;font-size:.85rem;font-weight:700}
+.overview{margin-top:10px}
+.overview table{border-collapse:separate;border-spacing:0;border-radius:10px;overflow:hidden}
+.overview th,.overview td{padding:9px 10px;background:#fff}
+.overview thead th{background:#244362}
+.overview tbody th{background:#f2f6ff;color:#223f60}
+.overview .next-date time{color:inherit}
+.overview td:nth-child(3){background:#f8fbff;border-left:1px solid #e3ecf4}
+.mobile-column{display:none}
+.detail-section{margin-top:17px}
+.vaccine-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px;margin-top:9px}
+.vaccine-cards .result{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;min-width:0;padding:12px 13px;background:#fff;overflow-wrap:anywhere}
+.vaccine-cards .result .status{color:var(--accent);background:var(--tint)}
+.vaccine-cards .result .lead-action{color:#223e59;font-weight:700;margin-top:8px}
+.vaccine-cards .result details summary{min-height:34px;display:list-item;padding-block:5px}
+#overview-heading,#report-details,#report-reminders{scroll-margin-top:12px}
+@media screen and (max-width:860px){.layout{grid-template-columns:minmax(0,1fr)}.hero .wrap{min-height:0}.vaccine-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (max-width:590px){
+  .hero .wrap{padding-block:18px}
+  .hero h1{font-size:1.95rem}
+  .version{margin-top:10px}
+  .version small{display:inline-block;margin-left:8px}
+  .demo{margin-bottom:12px}
+  input:not([type=checkbox]),select{font-size:16px;min-height:44px}
+  .vaccine-cards{grid-template-columns:minmax(0,1fr)}
+  .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .report-links{gap:0 11px}
+  .overview table,.overview tbody{display:block;border:0}
+  .overview table{overflow:visible}
+  .overview thead{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .overview tbody tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);overflow:hidden;border:1px solid var(--line);border-radius:9px;margin-bottom:8px}
+  .overview tbody th,.overview tbody td{width:auto;min-width:0;border-bottom:0}
+  .overview tbody th{grid-column:1/-1;border-bottom:1px solid var(--line);padding:6px 9px}
+  .overview tbody td{display:block;padding:8px 7px}
+  .mobile-column{display:block;font-size:.77rem;font-weight:750;color:#425c76;margin-bottom:4px}
+}
+@media print{
+  :root{color-scheme:light}
+  .hero,.hero .wrap,#report-panel>.panel-head,.vaccine-cards .result,.overview thead th,.overview tbody th,.overview td:nth-child(3){background:white;color:#172941}
+  .hero{border-bottom:2px solid #315673}.hero .version{padding-left:0}
+  .report-links,.eyebrow{display:none!important}
+  .panel-head{padding-block:8px}
+  .metric-grid li{padding:4px 8px}
+  .overview th,.overview td{padding:6px 7px}
+  .result-strip,.case-summary{break-inside:avoid}
+  .metric-grid li,.vaccine-cards .result{background:#fff!important;border-color:#c5cdd6;border-top-color:var(--accent)}
+  .overview table{display:table!important;table-layout:fixed;border:1px solid #b9c5d1}
+  .overview thead th{border-bottom:1px solid #a5b1be}
+  .overview td:nth-child(3){font-weight:600}
+  .vaccine-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .detail-section h3.section-title{break-after:avoid}
+  .event-list,.clinical-note{background:white;border-color:#bdc8d4}
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要內容</a>
 <header class="hero"><div class="wrap">
 <div><h1>CKD 疫苗接種導航</h1><p class="subtitle">成人慢性腎臟病、HD／PD 與腎移植的接種時程</p></div>
-<p class="version">指引與公費規則查核日<strong>2026.12.07</strong><small id="pcv-revision">肺鏈與雲林補助更新：2026.12.08</small></p>
+<p class="version">指引與公費規則查核日<strong>2026.12.07</strong><small id="pcv-revision">肺鏈與雲林補助更新：2026.12.08</small><small>接種總表新版</small></p>
 </div></header>
 <div class="nav-shell"><div class="wrap nav" role="tablist" aria-label="功能">
 <button type="button" id="tab-assess" role="tab" aria-controls="assess" aria-selected="true">個案評估</button>
@@ -58,7 +136,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 </div>
 <div class="layout">
 <section class="panel" id="form-panel">
-<div class="panel-head"><h2>個案資料</h2><p>年齡為評估日的足歲。未知的接種史可保留待查。</p></div>
+<div class="panel-head"><span class="eyebrow">第 1 步</span><h2>填寫個案資料</h2><p>先填年齡、日期與腎臟狀態，再按需要展開接種史。未知可留白。</p></div>
 <form id="patient-form" autocomplete="off">
 <div class="fields">
 <label><span>年齡（歲）</span><input name="age" type="number" min="18" max="125" step="1" inputmode="numeric" placeholder="18 歲以上" required></label>
@@ -137,9 +215,9 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padd
 <p id="error" class="error" role="alert" hidden></p>
 </form>
 </section>
-<section class="panel" aria-labelledby="result-heading">
-<div class="panel-head results-head"><div><h2 id="result-heading" tabindex="-1">接種與追蹤建議</h2><p id="result-context">依接種史、風險與間隔檢視六種疫苗。</p></div><button type="button" id="print-button" class="secondary" disabled>列印評估</button></div>
-<div id="result-message" class="empty" role="status"><h3>輸入個案資料，或載入上方示範</h3><p>填寫日期後可換算適用的最早接種日或抗體追蹤時點。</p>
+<section class="panel" id="report-panel" aria-labelledby="result-heading">
+<div class="panel-head results-head"><div><span class="eyebrow">第 2 步</span><h2 id="result-heading" tabindex="-1">查看接種與追蹤</h2><p id="result-context">已接種、實際日期與下一步都在同一張總表。</p></div><button type="button" id="print-button" class="secondary" disabled>列印評估</button></div>
+<div id="result-message" class="empty" role="status"><h3>輸入資料，或先看示範病例</h3><p>產生評估後，先看重點，再對照 6 種疫苗的實際接種紀錄與後續日期。</p>
 <p id="stale-note" class="stale" hidden>資料已變更，請按「產生評估」更新結果。</p>
 <ul><li>流感 <span>每季 1 劑</span></li><li>COVID-19 <span>依本季劑次及追加資格</span></li><li>肺炎鏈球菌 <span>接種史與台灣公費條件</span></li><li>B 型肝炎 <span>接種療程與 anti-HBs</span></li><li>帶狀疱疹 <span>重組疫苗 2 劑</span></li><li>RSV <span>風險年齡與 1 劑時程</span></li></ul>
 </div>
@@ -718,20 +796,34 @@ function renderOverview(rows,data) {
   }
   const table = element('table');
   table.setAttribute('aria-labelledby','overview-heading');
-  const head = table.createTHead().insertRow();
+  table.setAttribute('role','table');
+  const mobileColumn = title => {
+    const label = element('span',title,'mobile-column');
+    label.setAttribute('aria-hidden','true');
+    return label;
+  };
+  const thead = table.createTHead();
+  thead.setAttribute('role','rowgroup');
+  const head = thead.insertRow();
+  head.setAttribute('role','row');
   for (const text of ['疫苗','已接種／實際日期','下次接種／追蹤']) {
     const col = element('th',text);
     col.scope = 'col';
+    col.setAttribute('role','columnheader');
     head.append(col);
   }
   const body = table.createTBody();
+  body.setAttribute('role','rowgroup');
   for (const row of rows) {
     const tr = body.insertRow();
+    tr.setAttribute('role','row');
     const name = element('th',row.name);
     name.scope = 'row';
+    name.setAttribute('role','rowheader');
     tr.append(name);
     const received = tr.insertCell();
-    received.append(element('span',row.record,'status '+row.tone));
+    received.setAttribute('role','cell');
+    received.append(mobileColumn('已接種／實際日期'),element('span',row.record,'status '+row.tone));
     for (const [label,date] of row.dates) {
       const line = element('p',label+' ','date-line');
       line.append(dateElement(date));
@@ -741,7 +833,8 @@ function renderOverview(rows,data) {
       received.append(element('p','實際日期未填','date-line'));
     }
     const action = tr.insertCell();
-    action.append(element('strong',row.next.title));
+    action.setAttribute('role','cell');
+    action.append(mobileColumn('下次接種／追蹤'),element('strong',row.next.title));
     const {start,end,tag,note} = row.next;
     if (start) {
       const dateLine = element('p',undefined,'next-date'+(end && end < data.asOf ? ' late' : ''));
@@ -770,7 +863,9 @@ function renderOverview(rows,data) {
 }
 function renderReminders(reminders,asOf) {
   const block = element('section',undefined,'event-list');
-  block.append(element('h3','追蹤提醒'));
+  const title = element('h3','追蹤提醒');
+  title.id = 'report-reminders';
+  block.append(title);
   if (!reminders.length) {
     block.append(element('p','目前沒有可換算的追蹤日期。若團隊已排定日期，可填寫「自訂追蹤日期」。','hint'));
     return block;
@@ -850,17 +945,47 @@ function renderGuides() {
   base.append(' ',sourceLink('tdap'));
   $('#guide-content').replaceChildren(region,base);
 }
+function assessmentSummary(items) {
+  return [
+    ['review','需複核'],
+    ['ready','可評估'],
+    ['wait','待參考時點'],
+    ['done','已完成／本期不需']
+  ].map(([tone,label]) => ({tone,label,items:items.filter(item => item.tone === tone).map(item => item.id)}));
+}
+function renderAssessmentSummary(items) {
+  const summary = element('section',undefined,'result-strip');
+  const title = element('h3','本次評估重點');
+  title.id = 'report-summary-heading';
+  summary.setAttribute('aria-labelledby',title.id);
+  const metrics = element('ul',undefined,'metric-grid');
+  for (const {tone,label,items:ids} of assessmentSummary(items)) {
+    const metric = element('li',undefined,'tone-'+tone);
+    metric.append(element('strong',ids.length+' 項'),element('span',label));
+    metrics.append(metric);
+  }
+  const links = element('nav',undefined,'report-links');
+  links.setAttribute('aria-label','結果快速前往');
+  for (const [id,label] of [['overview-heading','接種總表'],['report-details','個別疫苗'],['report-reminders','追蹤提醒']]) {
+    const link = element('a',label);
+    link.href = '#'+id;
+    links.append(link);
+  }
+  summary.append(title,metrics,element('p','這是評估狀態，不是接種指示；請核對病歷、時程及個別條件。','result-guide'),links);
+  return summary;
+}
 function renderResult(analysis, data, demoButton) {
   const view = $('#results');
   view.replaceChildren();
   const history = doseHistory(data);
   const reminders = getReminders(analysis,data);
-  view.append(renderOverview(overviewRows(analysis,data,history,reminders),data));
+  view.append(renderAssessmentSummary(analysis.items));
+  let demoSummary;
   if (demoButton) {
     const [caseText, focus] = DEMO_NOTES[demoButton.dataset.demo];
     const summary = element('section',undefined,'case-summary');
     summary.append(element('h3','示範病例｜'+demoButton.textContent),element('p',caseText),element('p','判讀重點｜'+focus));
-    view.append(summary);
+    demoSummary = summary;
     demoButton.setAttribute('aria-pressed','true');
   }
   const notices = [...analysis.notes];
@@ -872,13 +997,20 @@ function renderResult(analysis, data, demoButton) {
     if (analysis.notes.length) callout.append(detailLinks(['ids','tx','acr','rzv','tsn']));
     view.append(callout);
   }
+  view.append(renderOverview(overviewRows(analysis,data,history,reminders),data));
+  if (demoSummary) view.append(demoSummary);
+  const detailSection = element('section',undefined,'detail-section');
+  const detailTitle = element('h3','各疫苗判讀與原因','section-title');
+  detailTitle.id = 'report-details';
+  detailSection.setAttribute('aria-labelledby',detailTitle.id);
+  const cardGrid = element('div',undefined,'vaccine-cards');
   for (const item of analysis.items) {
-    const card = element('article',undefined,'result');
+    const card = element('article',undefined,'result tone-'+item.tone);
     const line = element('div',undefined,'result-top');
     line.append(element('h3',GUIDES[item.id][0]),element('span',item.label,'status '+item.tone));
     const details = element('details');
     details.append(element('summary','查看依據與來源'),detailLinks(item.sources));
-    card.append(line,element('p',item.message));
+    card.append(line,element('p',item.message,'lead-action'));
     if (history[item.id].length) {
       const recorded = history[item.id].map(([label,date]) => label+' '+displayDate(date)).join('・');
       card.append(element('p','實際紀錄｜'+recorded,'dose-history'));
@@ -893,9 +1025,10 @@ function renderResult(analysis, data, demoButton) {
       card.append(referral);
     }
     card.append(details);
-    view.append(card);
+    cardGrid.append(card);
   }
-  view.append(renderReminders(reminders,data.asOf));
+  detailSection.append(detailTitle,cardGrid);
+  view.append(detailSection,renderReminders(reminders,data.asOf));
   $('#result-context').textContent = data.age+' 歲・'+STAGES[data.stage]+'・評估日 '+displayDate(data.asOf);
   $('#result-message').hidden = true;
   view.hidden = false;
